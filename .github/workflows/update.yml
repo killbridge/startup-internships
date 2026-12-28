@@ -1,0 +1,39 @@
+name: Update lists
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the lists
+        run: |
+          set -euo pipefail
+          base=https://api.startup.jobs/internal/github_lists
+          mkdir "$RUNNER_TEMP/lists"
+          for list in startup-internships new-grad-jobs remote-junior-jobs; do
+            curl --fail --silent --show-error --retry 3 --max-time 60 "$base/$list" -o "$RUNNER_TEMP/lists/$list.md"
+            # An empty list means something broke on our side: keep the last good one.
+            grep -q "^| Company | Job |" "$RUNNER_TEMP/lists/$list.md"
+          done
+          curl --fail --silent --show-error --retry 3 --max-time 60 "$base" -o "$RUNNER_TEMP/lists/README.md"
+          grep -q "^| List | Open jobs |" "$RUNNER_TEMP/lists/README.md"
+          cp "$RUNNER_TEMP"/lists/*.md .
+      - name: Commit what changed
+        run: |
+          git add -- *.md
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --quiet -m "Update jobs"
+          git push --quiet
