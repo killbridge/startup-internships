@@ -4,9 +4,9 @@ Open jobs at startups for students, new graduates and juniors. The lists update 
 
 | List | Open jobs |
 | --- | --- |
-| **[Startup internships](startup-internships.md)**<br>Internships, co-ops and working student jobs at startups. | 1,549 |
-| **[New grad jobs at startups](new-grad-jobs.md)**<br>Startup jobs for people who just graduated or are about to. | 103 |
-| **[Remote junior jobs at startups](remote-junior-jobs.md)**<br>Remote startup jobs for juniors, entry-level hires and new graduates. | 66 |
+| **[Startup internships](startup-internships.md)**<br>Internships, co-ops and working student jobs at startups. | 1,575 |
+| **[New grad jobs at startups](new-grad-jobs.md)**<br>Startup jobs for people who just graduated or are about to. | 105 |
+| **[Remote junior jobs at startups](remote-junior-jobs.md)**<br>Remote startup jobs for juniors, entry-level hires and new graduates. | 68 |
 
 ## How it works
 

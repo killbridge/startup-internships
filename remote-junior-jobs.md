@@ -1,11 +1,11 @@
 # Remote junior jobs at startups
 
-Remote startup jobs for juniors, entry-level hires and new graduates. 66 open jobs from the last 30 days, updated December 29, 2026.
+Remote startup jobs for juniors, entry-level hires and new graduates. 68 open jobs from the last 30 days, updated December 29, 2026.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/remote-jobs?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs)
 
 - [United States](#united-states) (14)
-- [Everywhere else](#everywhere-else) (52)
+- [Everywhere else](#everywhere-else) (54)
 
 ## United States
 
@@ -47,6 +47,7 @@ Remote startup jobs for juniors, entry-level hires and new graduates. 66 open jo
 | Parallels | [Junior Online Marketing Specialist](https://startup.jobs/junior-online-marketing-specialist-parallels-inc-11091730?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Mauritius) | Dec 18 |
 | Reachdesk | [Junior Business Systems Engineer](https://startup.jobs/junior-business-systems-engineer-reachdesk-11093402?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (London, United Kingdom) | Dec 18 |
 | Canonical | [Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu](https://startup.jobs/graduate-software-engineer-open-source-and-linux-canonical-ubuntu-canonical-11087139?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Home based - Worldwide) | Dec 18 |
+| Boosta | [Junior Quality and Billing Operations Specialist \| Edlight](https://startup.jobs/junior-quality-and-billing-operations-specialist-edlight-boosta-11365720?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Ukraine) | Dec 18 |
 | SKELAR | [Junior Marketing Operations ( Perfomance Team )](https://startup.jobs/junior-marketing-operations-perfomance-team-skelar-11088066?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Ukraine) | Dec 18 |
 | Wagepoint | [Junior Graphic Designer](https://startup.jobs/junior-graphic-designer-wagepoint-11083967?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Canada) | Dec 17 |
 | Centro.team | [Junior Sales Coordinator](https://startup.jobs/junior-sales-coordinator-centroteam-11080205?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote | Dec 17 |
@@ -74,6 +75,7 @@ Remote startup jobs for juniors, entry-level hires and new graduates. 66 open jo
 | Acturis | [Junior Insurance Technology Sales Executive](https://startup.jobs/junior-insurance-technology-sales-executive-homepage-206-10996833?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Canada) | Dec 9 |
 | 3 Oaks Gaming | [Junior Manual QA Engineer](https://startup.jobs/junior-manual-qa-engineer-3-oaks-gaming-11001209?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Slovakia) | Dec 9 |
 | 1KOMMA5° | [Junior Technical B2B Support / Elektrotechnik im Innendienst](https://startup.jobs/junior-technical-b2b-support-elektrotechnik-im-innendienst-m-w-d-1komma5-10992153?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote | Dec 8 |
+| Emerging Travel Group | [Junior Reconciliation Specialist](https://startup.jobs/junior-reconciliation-specialist-emerging-travel-group-10996066?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Kazakhstan) | Dec 8 |
 | Crux OCM | [Junior Hydraulic/Simulation Engineer](https://startup.jobs/junior-hydraulic-simulation-engineer-crux-ocm-11040371?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Canada) | Dec 7 |
 | TripleTen | [Ejecutivo/a de Ventas Junior \| Inicia en enero 2027](https://startup.jobs/ejecutivo-a-de-ventas-junior-inicia-en-enero-2027-tripleten-10974709?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Colombia) | Dec 7 |
 | TripleTen | [Asesor/a de Admisiones Junior \| Inicia tu carrera en EdTech](https://startup.jobs/asesor-a-de-admisiones-junior-inicia-tu-carrera-en-edtech-tripleten-10974706?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Colombia) | Dec 7 |
