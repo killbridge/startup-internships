@@ -1,17 +1,19 @@
 # New grad jobs at startups
 
-Startup jobs for people who just graduated or are about to. 100 open jobs from the last 30 days, updated December 28, 2026.
+Startup jobs for people who just graduated or are about to. 103 open jobs from the last 30 days, updated December 29, 2026.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs)
 
-- [United States](#united-states) (50)
-- [United Kingdom](#united-kingdom) (17)
+- [United States](#united-states) (51)
+- [United Kingdom](#united-kingdom) (19)
 - [Everywhere else](#everywhere-else) (33)
 
 ## United States
 
 | Company | Job | Location | Posted |
 | --- | --- | --- | --- |
+| Nabi | [Nabi Registered Dietitian – Early Career (Part-Time)](https://startup.jobs/nabi-registered-dietitian-early-career-part-time-nabi-11460559?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Remote (U.S.) | Dec 28 |
+| Nabi | [Nabi Registered Dietitian – Early Career (Full-Time)](https://startup.jobs/nabi-registered-dietitian-early-career-full-time-nabi-11460558?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Remote (U.S.) | Dec 28 |
 | Global Foundries | [Analyst, Data Systems and Automation (2027 New College Graduate)](https://startup.jobs/analyst-data-systems-and-automation-2027-new-college-graduate-global-foundries-11421955?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Austin, Texas, U.S. | Dec 24 |
 | Shield | [Engineer I, Flight Test - New Grad](https://startup.jobs/engineer-i-flight-test-new-grad-6219-shield-4-11389968?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Diego, California, U.S. | Dec 24 |
 | GlobalFoundries | [Analyst, Data Systems and Automation (2027 New College Graduate)](https://startup.jobs/analyst-data-systems-and-automation-2027-new-college-graduate-globalfoundries-us-inc-11133874?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Austin, Texas, U.S. | Dec 24 |
@@ -61,7 +63,6 @@ Startup jobs for people who just graduated or are about to. 100 open jobs from t
 | Scout AI | [Software Engineer, Agent Harnessing (New Grad, 2027)](https://startup.jobs/software-engineer-agent-harnessing-new-grad-2027-scoutco-ai-11323096?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Sunnyvale, California, U.S. | Dec 1 |
 | Anduril Industries | [2027 New Grad Optical Engineer](https://startup.jobs/2027-new-grad-optical-engineer-anduril-industries-company-10916595?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Waltham, Massachusetts, U.S. | Nov 30 |
 | Uber Freight | [Management Trainee Professional (New Grad) - 2027](https://startup.jobs/management-trainee-professional-new-grad-2027-uber-freight-10912065?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Pennsylvania, U.S. | Nov 30 |
-| Rivet Industries | [Software Engineer, XR Team (New Grads)](https://startup.jobs/software-engineer-xr-team-new-grads-rivet-us-11337325?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Bellevue, U.S. | Nov 29 |
 
 ## United Kingdom
 
@@ -70,10 +71,12 @@ Startup jobs for people who just graduated or are about to. 100 open jobs from t
 | Radius | [Graduate Sales Executive](https://startup.jobs/graduate-sales-executive-radius-limited-11128950?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 23 |
 | Cirrus Logic | [Graduate Validation and Characterization Engineer](https://startup.jobs/graduate-validation-and-characterization-engineer-cirrus-com-11092633?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 18 |
 | Cirrus Logic | [Graduate Validation Engineer](https://startup.jobs/graduate-validation-engineer-cirrus-com-11092634?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 18 |
+| VetPlus | [Graduate Sales Executive - Kent and Surrounding Areas](https://startup.jobs/graduate-sales-executive-kent-and-surrounding-areas-vetplus-11093885?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 18 |
 | Radius | [Finance Graduate Programme](https://startup.jobs/finance-graduate-programme-radius-limited-11093258?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 18 |
 | Navantia UK | [Graduate Naval Architect](https://startup.jobs/graduate-naval-architect-navantiauk-11067613?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 16 |
 | Navantia UK | [Graduate Business Management Office (BMO)](https://startup.jobs/graduate-business-management-office-bmo-navantiauk-11067614?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Belfast, United Kingdom | Dec 16 |
 | Navantia UK | [Graduate Production Planner](https://startup.jobs/graduate-production-planner-navantiauk-11067615?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Belfast, United Kingdom | Dec 16 |
+| VetPlus | [Graduate Sales Executive](https://startup.jobs/graduate-sales-executive-vetplus-11069702?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 16 |
 | ZoomInfo | [Graduate Content Producer, Organic Social](https://startup.jobs/graduate-content-producer-organic-social-zoominfo-technologies-llc-11053962?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Remote (London, United Kingdom) | Dec 15 |
 | Sungrow Europe | [Technical Sales Coordinator ESS – Graduate Program – London](https://startup.jobs/technical-sales-coordinator-ess-graduate-program-london-sungrow-europe-welcome-travele-11050650?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | London, United Kingdom | Dec 15 |
 | Cirrus Logic | [Graduate Product Test Engineer](https://startup.jobs/graduate-product-test-engineer-cirrus-com-11056165?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 15 |
