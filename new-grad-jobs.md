@@ -1,10 +1,10 @@
 # New grad jobs at startups
 
-Startup jobs for people who just graduated or are about to. 105 open jobs from the last 30 days, updated December 29, 2026.
+Startup jobs for people who just graduated or are about to. 109 open jobs from the last 30 days, updated December 29, 2026.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs)
 
-- [United States](#united-states) (51)
+- [United States](#united-states) (55)
 - [United Kingdom](#united-kingdom) (19)
 - [Everywhere else](#everywhere-else) (35)
 
@@ -29,6 +29,8 @@ Startup jobs for people who just graduated or are about to. 105 open jobs from t
 | Global Foundries | [New Product Development Test Engineer (2027 New College Graduate)](https://startup.jobs/new-product-development-test-engineer-2027-new-college-graduate-global-foundries-11422003?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Texas, U.S. | Dec 21 |
 | Global Foundries | [Facilities Engineering Technician, Bulk \& Specialty Gas - Associates Degree (2027 New College Graduate)](https://startup.jobs/facilities-engineering-technician-bulk-specialty-gas-associates-degree-2027-new-college-graduate-global-foundries-11422002?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Vermont, U.S. | Dec 21 |
 | GlobalFoundries | [New Product Development Test Engineer (2027 New College Graduate)](https://startup.jobs/new-product-development-test-engineer-2027-new-college-graduate-globalfoundries-us-inc-11102217?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Texas, U.S. | Dec 21 |
+| Tutor Intelligence | [Mechanical Engineer, Robotics (Early Career)](https://startup.jobs/mechanical-engineer-robotics-early-career-tutor-intelligence-11474185?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Massachusetts, U.S. | Dec 20 |
+| Tutor Intelligence | [Electrical Engineer, Robotics (Early Career)](https://startup.jobs/electrical-engineer-robotics-early-career-tutor-intelligence-11474172?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Massachusetts, U.S. | Dec 20 |
 | AppZen | [Recruiting Coordinator (New Grad)](https://startup.jobs/recruiting-coordinator-new-grad-appzen-11095342?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Jose, California, U.S. | Dec 18 |
 | Appian | [Solution Engineering Analyst (Dec 2026 Grads)](https://startup.jobs/solution-engineering-analyst-dec-2026-grads-appian-corporation-11076903?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Virginia, U.S. | Dec 17 |
 | Gauntlet Networks | [Software Engineer (Early Career)](https://startup.jobs/software-engineer-early-career-gauntlet-networks-11075893?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Remote (Los Angeles, California, U.S.) | Dec 17 |
@@ -55,9 +57,11 @@ Startup jobs for people who just graduated or are about to. 105 open jobs from t
 | Formlabs | [Technical Sales Representative (December 2026 Grad)](https://startup.jobs/technical-sales-representative-december-2026-grad-formlabs-11010454?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Massachusetts, U.S. | Dec 9 |
 | SpaceX | [New Graduate Engineer, Chemical \& Materials - '26/'27 (Starlink/Starmind)](https://startup.jobs/new-graduate-engineer-chemical-materials-26-27-starlink-starmind-spacex-10985770?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Texas, U.S. | Dec 7 |
 | SpaceX | [New Graduate Engineer, Electrical - '26/'27 (Starlink/Starmind)](https://startup.jobs/new-graduate-engineer-electrical-26-27-starlink-starmind-spacex-10985771?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Texas, U.S. | Dec 7 |
+| Old Mission | [ETF Sales Trader - 2027 Graduate Program (August Start)](https://startup.jobs/etf-sales-trader-2027-graduate-program-august-start-old-mission-11474723?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | New York, U.S. | Dec 7 |
 | Shield | [Engineer I, Software Integration - New Grad](https://startup.jobs/engineer-i-software-integration-new-grad-6214-shield-4-11389990?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Diego, California, U.S. | Dec 7 |
 | Astro Mechanica | [Airframe Build Engineer (Early Career)](https://startup.jobs/airframe-build-engineer-early-career-astro-mechanica-10971162?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Francisco, California, U.S. | Dec 4 |
 | Genius AI | [Customer Support Expert - New Grad](https://startup.jobs/customer-support-expert-new-grad-genius-ai-11246606?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Remote (U.S.) | Dec 3 |
+| Nano Nuclear Energy | [Early Career Professionals - Graduating 2027](https://startup.jobs/early-career-professionals-graduating-2027-nano-nuclear-energy-11482743?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Illinois, U.S. | Dec 2 |
 | Astro Mechanica | [Aerodynamics Engineer (Early Career)](https://startup.jobs/aerodynamics-engineer-early-career-astro-mechanica-10946971?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Francisco, California, U.S. | Dec 2 |
 | Verkada | [Embedded Software Engineer - University Graduate 2027](https://startup.jobs/embedded-software-engineer-university-graduate-2027-verkada-10930212?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Mateo, California, U.S. | Dec 1 |
 | Scout AI | [Software Engineer, Agent Harnessing (New Grad, 2027)](https://startup.jobs/software-engineer-agent-harnessing-new-grad-2027-scoutco-ai-11323096?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Sunnyvale, California, U.S. | Dec 1 |
