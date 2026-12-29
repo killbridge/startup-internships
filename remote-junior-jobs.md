@@ -1,11 +1,11 @@
 # Remote junior jobs at startups
 
-Remote startup jobs for juniors, entry-level hires and new graduates. 68 open jobs from the last 30 days, updated December 29, 2026.
+Remote startup jobs for juniors, entry-level hires and new graduates. 70 open jobs from the last 30 days, updated December 29, 2026.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/remote-jobs?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs)
 
 - [United States](#united-states) (14)
-- [Everywhere else](#everywhere-else) (54)
+- [Everywhere else](#everywhere-else) (56)
 
 ## United States
 
@@ -30,6 +30,8 @@ Remote startup jobs for juniors, entry-level hires and new graduates. 68 open jo
 
 | Company | Job | Location | Posted |
 | --- | --- | --- | --- |
+| Fresh Prints | [Influencer Marketing Coordinator (Jr. Associate)](https://startup.jobs/influencer-marketing-coordinator-jr-associate-fresh-prints-11468353?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Philippines) | Dec 28 |
+| Scispot | [Junior AI Automation Engineer](https://startup.jobs/junior-ai-automation-engineer-scispot-11440894?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote | Dec 28 |
 | Appointedd | [Junior Software Engineer](https://startup.jobs/junior-software-engineer-appointedd-company-11132732?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (United Kingdom) | Dec 24 |
 | Caixa Mágica Software | [Junior Finance Controller](https://startup.jobs/junior-finance-controller-caixa-magica-software-11116590?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Porto, Portugal) | Dec 23 |
 | 360dialog | [Junior Software Engineer \| Remote](https://startup.jobs/junior-software-engineer-remote-360dialog-gmbh-11133262?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Argentina) | Dec 23 |

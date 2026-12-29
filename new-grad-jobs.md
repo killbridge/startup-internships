@@ -1,12 +1,12 @@
 # New grad jobs at startups
 
-Startup jobs for people who just graduated or are about to. 109 open jobs from the last 30 days, updated December 29, 2026.
+Startup jobs for people who just graduated or are about to. 111 open jobs from the last 30 days, updated December 29, 2026.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs)
 
 - [United States](#united-states) (55)
-- [United Kingdom](#united-kingdom) (19)
-- [Everywhere else](#everywhere-else) (35)
+- [United Kingdom](#united-kingdom) (20)
+- [Everywhere else](#everywhere-else) (36)
 
 ## United States
 
@@ -85,6 +85,7 @@ Startup jobs for people who just graduated or are about to. 109 open jobs from t
 | Sungrow Europe | [Technical Sales Coordinator ESS – Graduate Program – London](https://startup.jobs/technical-sales-coordinator-ess-graduate-program-london-sungrow-europe-welcome-travele-11050650?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | London, United Kingdom | Dec 15 |
 | Cirrus Logic | [Graduate Product Test Engineer](https://startup.jobs/graduate-product-test-engineer-cirrus-com-11056165?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 15 |
 | Vortexa | [Graduate Energy Market Analyst - September 2027 Start](https://startup.jobs/graduate-energy-market-analyst-september-2027-start-vortexa-11013566?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | London, United Kingdom | Dec 10 |
+| Energyline | [Graduate Cable Engineer](https://startup.jobs/graduate-cable-engineer-energyline-10996371?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Manchester, United Kingdom | Dec 9 |
 | Abound | [Graduate Talent Acquisition Partner – Business \& Operations](https://startup.jobs/graduate-talent-acquisition-partner-business-operations-getabound-com-10963139?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | London, United Kingdom | Dec 4 |
 | Navantia UK | [Graduate Production Engineer](https://startup.jobs/graduate-production-engineer-navantiauk-10941259?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 2 |
 | Navantia UK | [Graduate Business Management Office (BMO - Methil)](https://startup.jobs/graduate-business-management-office-bmo-methil-navantiauk-10941260?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 2 |
@@ -127,7 +128,8 @@ Startup jobs for people who just graduated or are about to. 109 open jobs from t
 | Samlino Group | [International Graduate Program - Samlino Group](https://startup.jobs/international-graduate-program-samlino-group-samlino-group-11037196?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Lisbon, Portugal | Dec 13 |
 | Samlino Group | [MBA Graduate Program - Samlino Group](https://startup.jobs/mba-graduate-program-samlino-group-samlino-group-11037206?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Lisbon, Portugal | Dec 13 |
 | Samlino Group | [Technology Graduate Program - Samlino Group](https://startup.jobs/technology-graduate-program-samlino-group-samlino-group-11037215?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Lisbon, Portugal | Dec 13 |
-| Bigblue | [Graduate Product Engineer](https://startup.jobs/graduate-product-engineer-bigblue-10950406?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Paris, France | Dec 3 |
+| Wincent | [Engineering Incubator for Final-Year Students and Fresh Graduates](https://startup.jobs/engineering-incubator-for-final-year-students-and-fresh-graduates-wincent-com-10991529?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Slovakia | Dec 8 |
+| Praetorian Aeronautics | [Graduate Engineering \| Expressions of Interest](https://startup.jobs/graduate-engineering-expressions-of-interest-praetorian-aeronautics-10982845?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Australia | Dec 7 |
 | Reolink | [Digital Advertising Executive(Entry-Level / Fresh Graduates)](https://startup.jobs/digital-advertising-executiveentry-level-fresh-graduates-reolink-10935192?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Kuala Lumpur, Malaysia | Dec 2 |
 | PolicyStreet | [Business Development Executive - Fresh Graduates](https://startup.jobs/business-development-executive-fresh-graduates-policystreet-11210985?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Kuala Lumpur, Malaysia | Dec 2 |
 | Fortive | [Early Career Electronic Technician](https://startup.jobs/early-career-electronic-technician-fortive-com-10924821?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Eindhoven, Netherlands | Dec 1 |
