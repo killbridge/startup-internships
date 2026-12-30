@@ -1,17 +1,18 @@
 # New grad jobs at startups
 
-Startup jobs for people who just graduated or are about to. 111 open jobs from the last 30 days, updated December 30, 2026.
+Startup jobs for people who just graduated or are about to. 112 open jobs from the last 30 days, updated December 30, 2026.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs)
 
 - [United States](#united-states) (56)
-- [United Kingdom](#united-kingdom) (19)
+- [United Kingdom](#united-kingdom) (20)
 - [Everywhere else](#everywhere-else) (36)
 
 ## United States
 
 | Company | Job | Location | Posted |
 | --- | --- | --- | --- |
+| GlobalFoundries | [CPU IP Design Engineer (2027 New College Graduate)](https://startup.jobs/cpu-ip-design-engineer-2027-new-college-graduate-globalfoundries-us-inc-11510963?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Santa Clara, California, U.S. | Dec 29 |
 | Global Foundries | [CPU IP Design Engineer (2027 New College Graduate)](https://startup.jobs/cpu-ip-design-engineer-2027-new-college-graduate-global-foundries-11505361?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Santa Clara, California, U.S. | Dec 29 |
 | Meow | [Software Engineer - December 2026 Graduates](https://startup.jobs/software-engineer-december-2026-graduates-meow-11470624?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | New York, U.S. | Dec 28 |
 | Nabi | [Nabi Registered Dietitian – Early Career (Part-Time)](https://startup.jobs/nabi-registered-dietitian-early-career-part-time-nabi-11460559?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Remote (U.S.) | Dec 28 |
@@ -42,14 +43,13 @@ Startup jobs for people who just graduated or are about to. 111 open jobs from t
 | ROBLOX | [\[2027\] Frontend Software Engineer, Early Career](https://startup.jobs/2027-frontend-software-engineer-early-career-roblox-11059354?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Mateo, California, U.S. | Dec 15 |
 | ROBLOX | [\[2027\] Security Software Engineer, Early Career](https://startup.jobs/2027-security-software-engineer-early-career-roblox-11059356?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Mateo, California, U.S. | Dec 15 |
 | ROBLOX | [\[2027\] Machine Learning Engineer, Early Career](https://startup.jobs/2027-machine-learning-engineer-early-career-roblox-11059355?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Mateo, California, U.S. | Dec 15 |
-| GlobalFoundries | [Advanced Manufacturing Equipment Engineer (2027 New College Graduate)](https://startup.jobs/advanced-manufacturing-equipment-engineer-2027-new-college-graduate-globalfoundries-us-inc-11059552?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | New York, U.S. | Dec 15 |
 | Carvana | [Market Operations Leadership Development Program - New Graduate- Chandler](https://startup.jobs/market-operations-leadership-development-program-new-graduate-chandler-carvana-11048161?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Arizona, U.S. | Dec 14 |
 | Carvana | [Customer Experience Management Trainee (New Grads)- Chandler](https://startup.jobs/customer-experience-management-trainee-new-grads-chandler-carvana-11048128?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Arizona, U.S. | Dec 14 |
+| Hopscotch | [Engineering Graduate Program Overseas at Tagmarshal](https://startup.jobs/engineering-graduate-program-overseas-at-tagmarshal-hopscotch-company-11360299?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | U.S. | Dec 14 |
 | Cowboy Space Corp. | [Tooling Design Engineer (Early Career I)](https://startup.jobs/tooling-design-engineer-early-career-i-cowboy-space-corp-11042015?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | U.S. | Dec 14 |
 | SpaceX | [New Graduate Software Engineer (Starshield)](https://startup.jobs/new-graduate-software-engineer-starshield-spacex-11034039?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Hawthorne, California, U.S. | Dec 11 |
 | Carvana | [Market Operations Leadership Development Program - New Graduate- PHX West](https://startup.jobs/market-operations-leadership-development-program-new-graduate-phx-west-carvana-11033824?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Tolleson, Arizona, U.S. | Dec 11 |
 | Carvana | [Customer Experience Management Trainee (New Grads)- PHX West](https://startup.jobs/customer-experience-management-trainee-new-grads-phx-west-carvana-11033798?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Tolleson, Arizona, U.S. | Dec 11 |
-| ATOMS | [AI Researcher - New Grad (BS/MS)](https://startup.jobs/ai-researcher-new-grad-bs-ms-atoms-11031403?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Francisco, California, U.S. | Dec 11 |
 | Affirm | [Social Media Specialist - Community, Early Career (SF)](https://startup.jobs/social-media-specialist-community-early-career-sf-affirm-2-11030916?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Francisco, California, U.S. | Dec 11 |
 | Netic | [Software Engineer, Product (New Grad)](https://startup.jobs/software-engineer-product-new-grad-netic-11023239?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Francisco, California, U.S. | Dec 11 |
 | Netic | [Forward Deployed Engineer (New Grad)](https://startup.jobs/forward-deployed-engineer-new-grad-netic-11023237?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Francisco, California, U.S. | Dec 11 |
@@ -88,6 +88,7 @@ Startup jobs for people who just graduated or are about to. 111 open jobs from t
 | Vortexa | [Graduate Energy Market Analyst - September 2027 Start](https://startup.jobs/graduate-energy-market-analyst-september-2027-start-vortexa-11013566?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | London, United Kingdom | Dec 10 |
 | Energyline | [Graduate Cable Engineer](https://startup.jobs/graduate-cable-engineer-energyline-10996371?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Manchester, United Kingdom | Dec 9 |
 | Abound | [Graduate Talent Acquisition Partner – Business \& Operations](https://startup.jobs/graduate-talent-acquisition-partner-business-operations-getabound-com-10963139?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | London, United Kingdom | Dec 4 |
+| Octopus Legacy | [Graduate Customer Success Specialist](https://startup.jobs/graduate-customer-success-specialist-octopus-legacy-11380580?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | London, United Kingdom | Dec 3 |
 | Navantia UK | [Graduate Production Engineer](https://startup.jobs/graduate-production-engineer-navantiauk-10941259?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 2 |
 | Navantia UK | [Graduate Business Management Office (BMO - Methil)](https://startup.jobs/graduate-business-management-office-bmo-methil-navantiauk-10941260?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 2 |
 | Radius | [Graduate Management Development Programme](https://startup.jobs/graduate-management-development-programme-radius-limited-10928295?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 1 |
