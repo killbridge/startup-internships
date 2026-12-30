@@ -1,17 +1,18 @@
 # New grad jobs at startups
 
-Startup jobs for people who just graduated or are about to. 112 open jobs from the last 30 days, updated December 30, 2026.
+Startup jobs for people who just graduated or are about to. 114 open jobs from the last 30 days, updated December 30, 2026.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs)
 
-- [United States](#united-states) (56)
+- [United States](#united-states) (57)
 - [United Kingdom](#united-kingdom) (20)
-- [Everywhere else](#everywhere-else) (36)
+- [Everywhere else](#everywhere-else) (37)
 
 ## United States
 
 | Company | Job | Location | Posted |
 | --- | --- | --- | --- |
+| Global Lending Services | [Financial Planning Specialist - December 2026 - May 2027 Grads](https://startup.jobs/financial-planning-specialist-december-2026-may-2027-grads-global-lending-services-llc-11498507?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | South Carolina, U.S. | Dec 29 |
 | GlobalFoundries | [CPU IP Design Engineer (2027 New College Graduate)](https://startup.jobs/cpu-ip-design-engineer-2027-new-college-graduate-globalfoundries-us-inc-11510963?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Santa Clara, California, U.S. | Dec 29 |
 | Global Foundries | [CPU IP Design Engineer (2027 New College Graduate)](https://startup.jobs/cpu-ip-design-engineer-2027-new-college-graduate-global-foundries-11505361?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Santa Clara, California, U.S. | Dec 29 |
 | Meow | [Software Engineer - December 2026 Graduates](https://startup.jobs/software-engineer-december-2026-graduates-meow-11470624?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | New York, U.S. | Dec 28 |
@@ -98,6 +99,7 @@ Startup jobs for people who just graduated or are about to. 112 open jobs from t
 
 | Company | Job | Location | Posted |
 | --- | --- | --- | --- |
+| Picnic Technologies | [Strategy - Future Leaders Graduate Program](https://startup.jobs/strategy-future-leaders-graduate-program-picnic-app-11498731?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Germany | Dec 29 |
 | Diodes Inc | [Customer Quality Engineer (New College Graduate)](https://startup.jobs/customer-quality-engineer-new-college-graduate-diodes-inc-11496855?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Not stated | Dec 29 |
 | Calix | [Graduate Trainee](https://startup.jobs/graduate-trainee-71-cdc-11496572?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Bengaluru, India | Dec 29 |
 | Pula | [Graduate Associate - Operational Research and Programme Implementation](https://startup.jobs/graduate-associate-operational-research-and-programme-implementation-pula-11464036?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Ethiopia | Dec 28 |

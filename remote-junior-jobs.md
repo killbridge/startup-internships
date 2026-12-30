@@ -4,8 +4,8 @@ Remote startup jobs for juniors, entry-level hires and new graduates. 74 open jo
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/remote-jobs?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs)
 
-- [United States](#united-states) (17)
-- [Everywhere else](#everywhere-else) (57)
+- [United States](#united-states) (16)
+- [Everywhere else](#everywhere-else) (58)
 
 ## United States
 
@@ -26,13 +26,13 @@ Remote startup jobs for juniors, entry-level hires and new graduates. 74 open jo
 | CorroHealth | [Jr Coordinator, Denials Management](https://startup.jobs/jr-coordinator-denials-management-corrohealth-inc-11034289?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (U.S.) | Dec 11 |
 | Gauntlet Networks | [Quant Developer (Early Career)](https://startup.jobs/quant-developer-early-career-gauntlet-networks-11013501?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Los Angeles, California, U.S.) | Dec 10 |
 | Topstep | [Junior Software Development Engineer in Test (SDET)](https://startup.jobs/junior-software-development-engineer-in-test-sdet-topstep-10996245?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (U.S.) | Dec 8 |
-| Datavant | [Health Information Specialist I -Entry Level-8904](https://startup.jobs/health-information-specialist-i-entry-level-8904-datavant-company-10948143?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Mississippi, U.S.) | Dec 3 |
 | Genius AI | [Customer Support Expert - New Grad](https://startup.jobs/customer-support-expert-new-grad-genius-ai-11246606?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (U.S.) | Dec 3 |
 
 ## Everywhere else
 
 | Company | Job | Location | Posted |
 | --- | --- | --- | --- |
+| Datavant | [Health Information Specialist I-Entry Level-9233](https://startup.jobs/health-information-specialist-i-entry-level-9233-datavant-company-11497440?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Georgia, South Carolina) | Dec 29 |
 | Burt Intelligence | [Solutions Engineer (Junior) Philippines](https://startup.jobs/solutions-engineer-junior-philippines-burt-intelligence-11496718?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Philippines) | Dec 29 |
 | Fresh Prints | [Influencer Marketing Coordinator (Jr. Associate)](https://startup.jobs/influencer-marketing-coordinator-jr-associate-fresh-prints-11468353?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Philippines) | Dec 28 |
 | Scispot | [Junior AI Automation Engineer](https://startup.jobs/junior-ai-automation-engineer-scispot-11440894?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote | Dec 28 |
