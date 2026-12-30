@@ -1,11 +1,11 @@
 # New grad jobs at startups
 
-Startup jobs for people who just graduated or are about to. 111 open jobs from the last 30 days, updated December 29, 2026.
+Startup jobs for people who just graduated or are about to. 111 open jobs from the last 30 days, updated December 30, 2026.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs)
 
-- [United States](#united-states) (55)
-- [United Kingdom](#united-kingdom) (20)
+- [United States](#united-states) (56)
+- [United Kingdom](#united-kingdom) (19)
 - [Everywhere else](#everywhere-else) (36)
 
 ## United States
@@ -29,6 +29,7 @@ Startup jobs for people who just graduated or are about to. 111 open jobs from t
 | Global Foundries | [New Product Development Test Engineer (2027 New College Graduate)](https://startup.jobs/new-product-development-test-engineer-2027-new-college-graduate-global-foundries-11422003?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Texas, U.S. | Dec 21 |
 | Global Foundries | [Facilities Engineering Technician, Bulk \& Specialty Gas - Associates Degree (2027 New College Graduate)](https://startup.jobs/facilities-engineering-technician-bulk-specialty-gas-associates-degree-2027-new-college-graduate-global-foundries-11422002?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Vermont, U.S. | Dec 21 |
 | GlobalFoundries | [New Product Development Test Engineer (2027 New College Graduate)](https://startup.jobs/new-product-development-test-engineer-2027-new-college-graduate-globalfoundries-us-inc-11102217?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Texas, U.S. | Dec 21 |
+| Actively AI | [Applied Research Engineer, Recent Grad](https://startup.jobs/applied-research-engineer-recent-grad-actively-ai-11294846?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | New York, U.S. | Dec 20 |
 | Tutor Intelligence | [Mechanical Engineer, Robotics (Early Career)](https://startup.jobs/mechanical-engineer-robotics-early-career-tutor-intelligence-11474185?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Massachusetts, U.S. | Dec 20 |
 | Tutor Intelligence | [Electrical Engineer, Robotics (Early Career)](https://startup.jobs/electrical-engineer-robotics-early-career-tutor-intelligence-11474172?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Massachusetts, U.S. | Dec 20 |
 | AppZen | [Recruiting Coordinator (New Grad)](https://startup.jobs/recruiting-coordinator-new-grad-appzen-11095342?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Jose, California, U.S. | Dec 18 |
@@ -91,15 +92,14 @@ Startup jobs for people who just graduated or are about to. 111 open jobs from t
 | Navantia UK | [Graduate Business Management Office (BMO - Methil)](https://startup.jobs/graduate-business-management-office-bmo-methil-navantiauk-10941260?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 2 |
 | Radius | [Graduate Management Development Programme](https://startup.jobs/graduate-management-development-programme-radius-limited-10928295?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 1 |
 | Radius | [Graduate C# Developer](https://startup.jobs/graduate-c-developer-radius-limited-10928296?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 1 |
-| Firstco | [Graduate Engineers](https://startup.jobs/graduate-engineers-firstco-11350375?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | London, United Kingdom | Nov 30 |
 
 ## Everywhere else
 
 | Company | Job | Location | Posted |
 | --- | --- | --- | --- |
+| Calix | [Graduate Trainee](https://startup.jobs/graduate-trainee-71-cdc-11496572?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Bengaluru, India | Dec 29 |
 | Pula | [Graduate Associate - Operational Research and Programme Implementation](https://startup.jobs/graduate-associate-operational-research-and-programme-implementation-pula-11464036?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Ethiopia | Dec 28 |
 | Pula | [Graduate Associate - Field Operations](https://startup.jobs/graduate-associate-field-operations-pula-11464035?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Uganda | Dec 28 |
-| Bolt.Earth | [Graduate Engineer Trainee](https://startup.jobs/graduate-engineer-trainee-boltearth-11362125?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Bengaluru, India | Dec 27 |
 | Funding Societies \| Modalku Group | [Associate, Process Automation (Fresh Grads are welcome)](https://startup.jobs/associate-process-automation-fresh-grads-are-welcome-funding-societies-modalku-grou-11159450?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Bangkok, Thailand | Dec 25 |
 | VIDIZMO | [Graduate Trainee Program 2027](https://startup.jobs/graduate-trainee-program-2027-vidizmo-llc-11126805?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Pakistan | Dec 23 |
 | XYZ Reality | [Graduate Site Engineer - Sines, Portugal](https://startup.jobs/graduate-site-engineer-sines-portugal-xyz-reality-11118418?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Portugal | Dec 22 |
