@@ -12,6 +12,7 @@ Startup jobs for people who just graduated or are about to. 111 open jobs from t
 
 | Company | Job | Location | Posted |
 | --- | --- | --- | --- |
+| Global Foundries | [CPU IP Design Engineer (2027 New College Graduate)](https://startup.jobs/cpu-ip-design-engineer-2027-new-college-graduate-global-foundries-11505361?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Santa Clara, California, U.S. | Dec 29 |
 | Meow | [Software Engineer - December 2026 Graduates](https://startup.jobs/software-engineer-december-2026-graduates-meow-11470624?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | New York, U.S. | Dec 28 |
 | Nabi | [Nabi Registered Dietitian – Early Career (Part-Time)](https://startup.jobs/nabi-registered-dietitian-early-career-part-time-nabi-11460559?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Remote (U.S.) | Dec 28 |
 | Nabi | [Nabi Registered Dietitian – Early Career (Full-Time)](https://startup.jobs/nabi-registered-dietitian-early-career-full-time-nabi-11460558?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Remote (U.S.) | Dec 28 |
@@ -27,7 +28,6 @@ Startup jobs for people who just graduated or are about to. 111 open jobs from t
 | Zendrop | [AI-First Fullstack Developer, Early Career](https://startup.jobs/ai-first-fullstack-developer-early-career-zendrop-11119234?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Florida, U.S. | Dec 22 |
 | Global Foundries | [Device Compact Modeling Engineer (2027 New College Graduate)](https://startup.jobs/device-compact-modeling-engineer-2027-new-college-graduate-global-foundries-11422004?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | New York, U.S. | Dec 21 |
 | Global Foundries | [New Product Development Test Engineer (2027 New College Graduate)](https://startup.jobs/new-product-development-test-engineer-2027-new-college-graduate-global-foundries-11422003?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Texas, U.S. | Dec 21 |
-| Global Foundries | [Facilities Engineering Technician, Bulk \& Specialty Gas - Associates Degree (2027 New College Graduate)](https://startup.jobs/facilities-engineering-technician-bulk-specialty-gas-associates-degree-2027-new-college-graduate-global-foundries-11422002?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Vermont, U.S. | Dec 21 |
 | GlobalFoundries | [New Product Development Test Engineer (2027 New College Graduate)](https://startup.jobs/new-product-development-test-engineer-2027-new-college-graduate-globalfoundries-us-inc-11102217?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Texas, U.S. | Dec 21 |
 | Actively AI | [Applied Research Engineer, Recent Grad](https://startup.jobs/applied-research-engineer-recent-grad-actively-ai-11294846?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | New York, U.S. | Dec 20 |
 | Tutor Intelligence | [Mechanical Engineer, Robotics (Early Career)](https://startup.jobs/mechanical-engineer-robotics-early-career-tutor-intelligence-11474185?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Massachusetts, U.S. | Dec 20 |
@@ -97,6 +97,7 @@ Startup jobs for people who just graduated or are about to. 111 open jobs from t
 
 | Company | Job | Location | Posted |
 | --- | --- | --- | --- |
+| Diodes Inc | [Customer Quality Engineer (New College Graduate)](https://startup.jobs/customer-quality-engineer-new-college-graduate-diodes-inc-11496855?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Not stated | Dec 29 |
 | Calix | [Graduate Trainee](https://startup.jobs/graduate-trainee-71-cdc-11496572?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Bengaluru, India | Dec 29 |
 | Pula | [Graduate Associate - Operational Research and Programme Implementation](https://startup.jobs/graduate-associate-operational-research-and-programme-implementation-pula-11464036?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Ethiopia | Dec 28 |
 | Pula | [Graduate Associate - Field Operations](https://startup.jobs/graduate-associate-field-operations-pula-11464035?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Uganda | Dec 28 |
@@ -131,5 +132,4 @@ Startup jobs for people who just graduated or are about to. 111 open jobs from t
 | Wincent | [Engineering Incubator for Final-Year Students and Fresh Graduates](https://startup.jobs/engineering-incubator-for-final-year-students-and-fresh-graduates-wincent-com-10991529?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Slovakia | Dec 8 |
 | Praetorian Aeronautics | [Graduate Engineering \| Expressions of Interest](https://startup.jobs/graduate-engineering-expressions-of-interest-praetorian-aeronautics-10982845?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Australia | Dec 7 |
 | Reolink | [Digital Advertising Executive(Entry-Level / Fresh Graduates)](https://startup.jobs/digital-advertising-executiveentry-level-fresh-graduates-reolink-10935192?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Kuala Lumpur, Malaysia | Dec 2 |
-| PolicyStreet | [Business Development Executive - Fresh Graduates](https://startup.jobs/business-development-executive-fresh-graduates-policystreet-11210985?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Kuala Lumpur, Malaysia | Dec 2 |
 | Fortive | [Early Career Electronic Technician](https://startup.jobs/early-career-electronic-technician-fortive-com-10924821?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Eindhoven, Netherlands | Dec 1 |

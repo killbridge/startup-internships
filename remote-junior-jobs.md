@@ -1,11 +1,11 @@
 # Remote junior jobs at startups
 
-Remote startup jobs for juniors, entry-level hires and new graduates. 72 open jobs from the last 30 days, updated December 30, 2026.
+Remote startup jobs for juniors, entry-level hires and new graduates. 71 open jobs from the last 30 days, updated December 30, 2026.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/remote-jobs?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs)
 
 - [United States](#united-states) (16)
-- [Everywhere else](#everywhere-else) (56)
+- [Everywhere else](#everywhere-else) (55)
 
 ## United States
 
@@ -66,7 +66,6 @@ Remote startup jobs for juniors, entry-level hires and new graduates. 72 open jo
 | Freedom24 | [Customer Support Specialist (English \& German) - Entry-Level](https://startup.jobs/customer-support-specialist-english-german-entry-level-freedom24-11315642?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Belarus) | Dec 14 |
 | Atolls | [Junior Editor - Dutch Speaking - Remote Spain](https://startup.jobs/junior-editor-m-f-x-dutch-speaking-remote-spain-atolls-11029748?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Madrid, Spain) | Dec 11 |
 | Topkey | [Bookkeeper (Junior-level)](https://startup.jobs/bookkeeper-junior-level-topkey-11441240?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Philippines) | Dec 11 |
-| ília | [JR Analista de Departamento Pessoal - Exclusiva para Pessoas com Deficiência (PCD)](https://startup.jobs/jr-analista-de-departamento-pessoal-exclusiva-para-pessoas-com-deficiencia-pcd-ilia-11016519?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Brazil) | Dec 10 |
 | Solvative | [Junior Boomi Developer](https://startup.jobs/junior-boomi-developer-solvative-11014478?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (India) | Dec 10 |
 | Atolls | [Junior Community Support Specialist](https://startup.jobs/junior-community-support-specialist-m-f-x-atolls-11017248?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Warsaw, Poland) | Dec 10 |
 | TrackMan | [Junior B\&P sales representative](https://startup.jobs/junior-bp-sales-representative-unleash-your-potential-at-tr-11043143?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Poland) | Dec 10 |
