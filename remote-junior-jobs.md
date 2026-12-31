@@ -1,11 +1,11 @@
 # Remote junior jobs at startups
 
-Remote startup jobs for juniors, entry-level hires and new graduates. 74 open jobs from the last 30 days, updated December 30, 2026.
+Remote startup jobs for juniors, entry-level hires and new graduates. 72 open jobs from the last 30 days, updated December 31, 2026.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/remote-jobs?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs)
 
-- [United States](#united-states) (16)
-- [Everywhere else](#everywhere-else) (58)
+- [United States](#united-states) (13)
+- [Everywhere else](#everywhere-else) (59)
 
 ## United States
 
@@ -14,13 +14,10 @@ Remote startup jobs for juniors, entry-level hires and new graduates. 74 open jo
 | One10 | [Junior DevOps Engineer](https://startup.jobs/junior-devops-engineer-le103-one10-llc-11497668?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Minneapolis, Minnesota, U.S.) | Dec 29 |
 | Zendesk | [Junior Forward Deployed Engineer](https://startup.jobs/junior-forward-deployed-engineer-zendesk-inc-11497484?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Texas, U.S.) | Dec 29 |
 | Nabi | [Nabi Registered Dietitian – Early Career (Part-Time)](https://startup.jobs/nabi-registered-dietitian-early-career-part-time-nabi-11460559?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (U.S.) | Dec 28 |
-| Nabi | [Nabi Registered Dietitian – Early Career (Full-Time)](https://startup.jobs/nabi-registered-dietitian-early-career-full-time-nabi-11460558?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (U.S.) | Dec 28 |
 | Roamarae Global Travel | [Work From Home Travel Consultant (Entry-Level Friendly)](https://startup.jobs/work-from-home-travel-consultant-entry-level-friendly-roamarae-global-travel-11275424?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Florida, U.S.) | Dec 26 |
-| Datavant | [Health Information Specialist I-Entry Level-9159](https://startup.jobs/health-information-specialist-i-entry-level-9159-datavant-company-11112881?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Wisconsin, U.S.) | Dec 22 |
 | Datavant | [Health Information Specialist I-Entry Level-9131](https://startup.jobs/health-information-specialist-i-entry-level-9131-datavant-company-11112880?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (North Carolina, U.S.) | Dec 22 |
 | VetsEZ | [Junior ICAM Engineer (Remote Opportunity)](https://startup.jobs/junior-icam-engineer-remote-opportunity-vetsez-11084055?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (South Carolina, U.S.) | Dec 18 |
 | Gauntlet Networks | [Software Engineer (Early Career)](https://startup.jobs/software-engineer-early-career-gauntlet-networks-11075893?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Los Angeles, California, U.S.) | Dec 17 |
-| Datavant | [Health Information Specialist I -Entry Level-9109](https://startup.jobs/health-information-specialist-i-entry-level-9109-datavant-company-11034736?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (North Dakota, U.S.) | Dec 11 |
 | SupplyHouse.com | [Junior Accountant](https://startup.jobs/junior-accountant-supplyhousecom-11030967?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (U.S.) | Dec 11 |
 | Datavant | [Health Information Specialist I - Entry Level-9072](https://startup.jobs/health-information-specialist-i-entry-level-9072-datavant-company-11034735?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (South Carolina, U.S.) | Dec 11 |
 | CorroHealth | [Jr Coordinator, Denials Management](https://startup.jobs/jr-coordinator-denials-management-corrohealth-inc-11034289?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (U.S.) | Dec 11 |
@@ -33,6 +30,7 @@ Remote startup jobs for juniors, entry-level hires and new graduates. 74 open jo
 | Company | Job | Location | Posted |
 | --- | --- | --- | --- |
 | Datavant | [Health Information Specialist I-Entry Level-9233](https://startup.jobs/health-information-specialist-i-entry-level-9233-datavant-company-11497440?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Georgia, South Carolina) | Dec 29 |
+| Evoplay Games | [Junior Accountant](https://startup.jobs/junior-accountant-evoplay-games-11497657?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote | Dec 29 |
 | Burt Intelligence | [Solutions Engineer (Junior) Philippines](https://startup.jobs/solutions-engineer-junior-philippines-burt-intelligence-11496718?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Philippines) | Dec 29 |
 | Fresh Prints | [Influencer Marketing Coordinator (Jr. Associate)](https://startup.jobs/influencer-marketing-coordinator-jr-associate-fresh-prints-11468353?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Philippines) | Dec 28 |
 | Scispot | [Junior AI Automation Engineer](https://startup.jobs/junior-ai-automation-engineer-scispot-11440894?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote | Dec 28 |

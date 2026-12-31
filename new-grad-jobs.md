@@ -1,12 +1,12 @@
 # New grad jobs at startups
 
-Startup jobs for people who just graduated or are about to. 114 open jobs from the last 30 days, updated December 30, 2026.
+Startup jobs for people who just graduated or are about to. 113 open jobs from the last 30 days, updated December 31, 2026.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs)
 
-- [United States](#united-states) (57)
-- [United Kingdom](#united-kingdom) (20)
-- [Everywhere else](#everywhere-else) (37)
+- [United States](#united-states) (53)
+- [United Kingdom](#united-kingdom) (22)
+- [Everywhere else](#everywhere-else) (38)
 
 ## United States
 
@@ -17,7 +17,6 @@ Startup jobs for people who just graduated or are about to. 114 open jobs from t
 | Global Foundries | [CPU IP Design Engineer (2027 New College Graduate)](https://startup.jobs/cpu-ip-design-engineer-2027-new-college-graduate-global-foundries-11505361?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Santa Clara, California, U.S. | Dec 29 |
 | Meow | [Software Engineer - December 2026 Graduates](https://startup.jobs/software-engineer-december-2026-graduates-meow-11470624?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | New York, U.S. | Dec 28 |
 | Nabi | [Nabi Registered Dietitian – Early Career (Part-Time)](https://startup.jobs/nabi-registered-dietitian-early-career-part-time-nabi-11460559?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Remote (U.S.) | Dec 28 |
-| Nabi | [Nabi Registered Dietitian – Early Career (Full-Time)](https://startup.jobs/nabi-registered-dietitian-early-career-full-time-nabi-11460558?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Remote (U.S.) | Dec 28 |
 | Global Foundries | [Analyst, Data Systems and Automation (2027 New College Graduate)](https://startup.jobs/analyst-data-systems-and-automation-2027-new-college-graduate-global-foundries-11421955?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Austin, Texas, U.S. | Dec 24 |
 | Shield | [Engineer I, Flight Test - New Grad](https://startup.jobs/engineer-i-flight-test-new-grad-6219-shield-4-11389968?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Diego, California, U.S. | Dec 24 |
 | GlobalFoundries | [Analyst, Data Systems and Automation (2027 New College Graduate)](https://startup.jobs/analyst-data-systems-and-automation-2027-new-college-graduate-globalfoundries-us-inc-11133874?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Austin, Texas, U.S. | Dec 24 |
@@ -66,14 +65,13 @@ Startup jobs for people who just graduated or are about to. 114 open jobs from t
 | Nano Nuclear Energy | [Early Career Professionals - Graduating 2027](https://startup.jobs/early-career-professionals-graduating-2027-nano-nuclear-energy-11482743?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Illinois, U.S. | Dec 2 |
 | Astro Mechanica | [Aerodynamics Engineer (Early Career)](https://startup.jobs/aerodynamics-engineer-early-career-astro-mechanica-10946971?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Francisco, California, U.S. | Dec 2 |
 | Verkada | [Embedded Software Engineer - University Graduate 2027](https://startup.jobs/embedded-software-engineer-university-graduate-2027-verkada-10930212?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Mateo, California, U.S. | Dec 1 |
-| Scout AI | [Software Engineer, Agent Harnessing (New Grad, 2027)](https://startup.jobs/software-engineer-agent-harnessing-new-grad-2027-scoutco-ai-11323096?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Sunnyvale, California, U.S. | Dec 1 |
-| Anduril Industries | [2027 New Grad Optical Engineer](https://startup.jobs/2027-new-grad-optical-engineer-anduril-industries-company-10916595?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Waltham, Massachusetts, U.S. | Nov 30 |
-| Uber Freight | [Management Trainee Professional (New Grad) - 2027](https://startup.jobs/management-trainee-professional-new-grad-2027-uber-freight-10912065?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Pennsylvania, U.S. | Nov 30 |
 
 ## United Kingdom
 
 | Company | Job | Location | Posted |
 | --- | --- | --- | --- |
+| Abound | [Graduate Customer Care Advisor](https://startup.jobs/graduate-customer-care-advisor-getabound-com-11514819?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 30 |
+| TS Imagine | [Graduate Analyst, Global Customer Service](https://startup.jobs/graduate-analyst-global-customer-service-ts-imagine-11449006?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | London, United Kingdom | Dec 28 |
 | Radius | [Graduate Sales Executive](https://startup.jobs/graduate-sales-executive-radius-limited-11128950?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 23 |
 | Cirrus Logic | [Graduate Validation and Characterization Engineer](https://startup.jobs/graduate-validation-and-characterization-engineer-cirrus-com-11092633?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 18 |
 | Cirrus Logic | [Graduate Validation Engineer](https://startup.jobs/graduate-validation-engineer-cirrus-com-11092634?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 18 |
@@ -102,6 +100,7 @@ Startup jobs for people who just graduated or are about to. 114 open jobs from t
 | Picnic Technologies | [Strategy - Future Leaders Graduate Program](https://startup.jobs/strategy-future-leaders-graduate-program-picnic-app-11498731?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Germany | Dec 29 |
 | Diodes Inc | [Customer Quality Engineer (New College Graduate)](https://startup.jobs/customer-quality-engineer-new-college-graduate-diodes-inc-11496855?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Not stated | Dec 29 |
 | Calix | [Graduate Trainee](https://startup.jobs/graduate-trainee-71-cdc-11496572?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Bengaluru, India | Dec 29 |
+| TS Imagine | [Graduate Analyst, Global Customer Service](https://startup.jobs/graduate-analyst-global-customer-service-ts-imagine-11449010?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Hong Kong | Dec 28 |
 | Pula | [Graduate Associate - Operational Research and Programme Implementation](https://startup.jobs/graduate-associate-operational-research-and-programme-implementation-pula-11464036?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Ethiopia | Dec 28 |
 | Pula | [Graduate Associate - Field Operations](https://startup.jobs/graduate-associate-field-operations-pula-11464035?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Uganda | Dec 28 |
 | Funding Societies \| Modalku Group | [Associate, Process Automation (Fresh Grads are welcome)](https://startup.jobs/associate-process-automation-fresh-grads-are-welcome-funding-societies-modalku-grou-11159450?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Bangkok, Thailand | Dec 25 |
