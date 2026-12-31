@@ -1,10 +1,10 @@
 # Remote junior jobs at startups
 
-Remote startup jobs for juniors, entry-level hires and new graduates. 71 open jobs from the last 30 days, updated December 31, 2026.
+Remote startup jobs for juniors, entry-level hires and new graduates. 69 open jobs from the last 30 days, updated December 31, 2026.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/remote-jobs?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs)
 
-- [United States](#united-states) (13)
+- [United States](#united-states) (11)
 - [Everywhere else](#everywhere-else) (58)
 
 ## United States
@@ -15,12 +15,10 @@ Remote startup jobs for juniors, entry-level hires and new graduates. 71 open jo
 | Zendesk | [Junior Forward Deployed Engineer](https://startup.jobs/junior-forward-deployed-engineer-zendesk-inc-11497484?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Texas, U.S.) | Dec 29 |
 | Nabi | [Nabi Registered Dietitian – Early Career (Part-Time)](https://startup.jobs/nabi-registered-dietitian-early-career-part-time-nabi-11460559?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (U.S.) | Dec 28 |
 | Roamarae Global Travel | [Work From Home Travel Consultant (Entry-Level Friendly)](https://startup.jobs/work-from-home-travel-consultant-entry-level-friendly-roamarae-global-travel-11275424?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Florida, U.S.) | Dec 26 |
-| Datavant | [Health Information Specialist I-Entry Level-9131](https://startup.jobs/health-information-specialist-i-entry-level-9131-datavant-company-11112880?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (North Carolina, U.S.) | Dec 22 |
 | VetsEZ | [Junior ICAM Engineer (Remote Opportunity)](https://startup.jobs/junior-icam-engineer-remote-opportunity-vetsez-11084055?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (South Carolina, U.S.) | Dec 18 |
 | Gauntlet Networks | [Software Engineer (Early Career)](https://startup.jobs/software-engineer-early-career-gauntlet-networks-11075893?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Los Angeles, California, U.S.) | Dec 17 |
 | SupplyHouse.com | [Junior Accountant](https://startup.jobs/junior-accountant-supplyhousecom-11030967?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (U.S.) | Dec 11 |
 | Datavant | [Health Information Specialist I - Entry Level-9072](https://startup.jobs/health-information-specialist-i-entry-level-9072-datavant-company-11034735?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (South Carolina, U.S.) | Dec 11 |
-| CorroHealth | [Jr Coordinator, Denials Management](https://startup.jobs/jr-coordinator-denials-management-corrohealth-inc-11034289?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (U.S.) | Dec 11 |
 | Gauntlet Networks | [Quant Developer (Early Career)](https://startup.jobs/quant-developer-early-career-gauntlet-networks-11013501?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Los Angeles, California, U.S.) | Dec 10 |
 | Topstep | [Junior Software Development Engineer in Test (SDET)](https://startup.jobs/junior-software-development-engineer-in-test-sdet-topstep-10996245?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (U.S.) | Dec 8 |
 | Genius AI | [Customer Support Expert - New Grad](https://startup.jobs/customer-support-expert-new-grad-genius-ai-11246606?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (U.S.) | Dec 3 |

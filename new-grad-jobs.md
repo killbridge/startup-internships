@@ -1,12 +1,12 @@
 # New grad jobs at startups
 
-Startup jobs for people who just graduated or are about to. 112 open jobs from the last 30 days, updated December 31, 2026.
+Startup jobs for people who just graduated or are about to. 109 open jobs from the last 30 days, updated December 31, 2026.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs)
 
-- [United States](#united-states) (54)
-- [United Kingdom](#united-kingdom) (21)
-- [Everywhere else](#everywhere-else) (37)
+- [United States](#united-states) (53)
+- [United Kingdom](#united-kingdom) (20)
+- [Everywhere else](#everywhere-else) (36)
 
 ## United States
 
@@ -65,7 +65,6 @@ Startup jobs for people who just graduated or are about to. 112 open jobs from t
 | Genius AI | [Customer Support Expert - New Grad](https://startup.jobs/customer-support-expert-new-grad-genius-ai-11246606?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Remote (U.S.) | Dec 3 |
 | Nano Nuclear Energy | [Early Career Professionals - Graduating 2027](https://startup.jobs/early-career-professionals-graduating-2027-nano-nuclear-energy-11482743?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Illinois, U.S. | Dec 2 |
 | Astro Mechanica | [Aerodynamics Engineer (Early Career)](https://startup.jobs/aerodynamics-engineer-early-career-astro-mechanica-10946971?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Francisco, California, U.S. | Dec 2 |
-| Verkada | [Embedded Software Engineer - University Graduate 2027](https://startup.jobs/embedded-software-engineer-university-graduate-2027-verkada-10930212?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Mateo, California, U.S. | Dec 1 |
 
 ## United Kingdom
 
@@ -91,7 +90,6 @@ Startup jobs for people who just graduated or are about to. 112 open jobs from t
 | Octopus Legacy | [Graduate Customer Success Specialist](https://startup.jobs/graduate-customer-success-specialist-octopus-legacy-11380580?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | London, United Kingdom | Dec 3 |
 | Navantia UK | [Graduate Production Engineer](https://startup.jobs/graduate-production-engineer-navantiauk-10941259?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 2 |
 | Navantia UK | [Graduate Business Management Office (BMO - Methil)](https://startup.jobs/graduate-business-management-office-bmo-methil-navantiauk-10941260?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 2 |
-| Radius | [Graduate Management Development Programme](https://startup.jobs/graduate-management-development-programme-radius-limited-10928295?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 1 |
 
 ## Everywhere else
 
@@ -99,7 +97,6 @@ Startup jobs for people who just graduated or are about to. 112 open jobs from t
 | --- | --- | --- | --- |
 | Picnic Technologies | [Strategy - Future Leaders Graduate Program](https://startup.jobs/strategy-future-leaders-graduate-program-picnic-app-11498731?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Germany | Dec 29 |
 | Diodes Inc | [Customer Quality Engineer (New College Graduate)](https://startup.jobs/customer-quality-engineer-new-college-graduate-diodes-inc-11496855?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Not stated | Dec 29 |
-| Calix | [Graduate Trainee](https://startup.jobs/graduate-trainee-71-cdc-11496572?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Bengaluru, India | Dec 29 |
 | TS Imagine | [Graduate Analyst, Global Customer Service](https://startup.jobs/graduate-analyst-global-customer-service-ts-imagine-11449010?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Hong Kong | Dec 28 |
 | Pula | [Graduate Associate - Operational Research and Programme Implementation](https://startup.jobs/graduate-associate-operational-research-and-programme-implementation-pula-11464036?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Ethiopia | Dec 28 |
 | Pula | [Graduate Associate - Field Operations](https://startup.jobs/graduate-associate-field-operations-pula-11464035?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Uganda | Dec 28 |
