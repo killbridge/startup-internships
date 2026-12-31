@@ -1,15 +1,15 @@
 # Startup internships
 
-Internships, co-ops and working student jobs at startups. 1,776 open jobs from the last 30 days, updated December 31, 2026.
+Internships, co-ops and working student jobs at startups. 1,760 open jobs from the last 30 days, updated December 31, 2026.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/internships?utm_source=github&utm_medium=list&utm_campaign=startup-internships)
 
-- [United States](#united-states) (737)
-- [Germany](#germany) (289)
-- [France](#france) (115)
+- [United States](#united-states) (726)
+- [Germany](#germany) (284)
+- [France](#france) (114)
 - [Canada](#canada) (57)
-- [India](#india) (57)
-- [Singapore](#singapore) (48)
+- [India](#india) (56)
+- [Singapore](#singapore) (47)
 - [Netherlands](#netherlands) (45)
 - [United Kingdom](#united-kingdom) (37)
 - [Brazil](#brazil) (34)
@@ -17,16 +17,16 @@ Internships, co-ops and working student jobs at startups. 1,776 open jobs from t
 - [Malaysia](#malaysia) (28)
 - [Indonesia](#indonesia) (23)
 - [Switzerland](#switzerland) (23)
-- [Vietnam](#vietnam) (17)
+- [Vietnam](#vietnam) (18)
 - [China](#china) (16)
 - [Philippines](#philippines) (13)
 - [Sweden](#sweden) (13)
 - [Belgium](#belgium) (11)
 - [Japan](#japan) (11)
 - [Poland](#poland) (11)
+- [Portugal](#portugal) (11)
 - [Italy](#italy) (10)
-- [Portugal](#portugal) (10)
-- [Everywhere else](#everywhere-else) (138)
+- [Everywhere else](#everywhere-else) (139)
 
 ## United States
 
@@ -35,6 +35,7 @@ Internships, co-ops and working student jobs at startups. 1,776 open jobs from t
 | Lilac | [Process Engineer Intern – Separation Technologies, Summer 2027](https://startup.jobs/process-engineer-intern-separation-technologies-summer-2027-lilac-11511743?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Berkeley, California, U.S. | Dec 30 |
 | Lilac | [Chemistry \& Process Technology Intern, Summer 2027](https://startup.jobs/chemistry-process-technology-intern-summer-2027-lilac-11511742?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Berkeley, California, U.S. | Dec 30 |
 | ReFibuy | [Solutions Engineer Intern](https://startup.jobs/solutions-engineer-intern-refibuy-inc-11510802?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Raleigh, North Carolina, U.S. | Dec 30 |
+| Imperative Care | [UX Design Intern](https://startup.jobs/ux-design-intern-imperative-care-11516235?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | California, U.S. | Dec 30 |
 | Evolv Technology | [Procurement \& Process Automation Intern (Summer 27)](https://startup.jobs/procurement-process-automation-intern-summer-27-evolv-technology-11515421?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Waltham, Massachusetts, U.S. | Dec 30 |
 | Terac | [Engineering Intern (2027 Summer)](https://startup.jobs/engineering-intern-2027-summer-terac-11514908?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | San Francisco, California, U.S. | Dec 30 |
 | Imprivata | [Cloud Platform DevOps Co-op (January-June)](https://startup.jobs/cloud-platform-devops-co-op-january-june-job-listings-imprivata-11513214?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Waltham, Massachusetts, U.S. | Dec 30 |
@@ -42,7 +43,7 @@ Internships, co-ops and working student jobs at startups. 1,776 open jobs from t
 | Cowboy Space Corp. | [Legal Intern](https://startup.jobs/legal-intern-cowboy-space-corp-11504845?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | California, U.S. | Dec 30 |
 | Vast | [Construction and Facilities Intern](https://startup.jobs/construction-and-facilities-intern-vast-11511939?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | California, U.S. | Dec 29 |
 | Fervo Energy | [Construction Intern](https://startup.jobs/construction-intern-fervo-energy-11506406?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Houston, Texas, U.S. | Dec 29 |
-| Tractian Technologies Inc. | [Tractian Robotics Engineering Intern](https://startup.jobs/tractian-robotics-engineering-intern-tractian-technologies-inc-11512788?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (U.S.) | Dec 29 |
+| Tractian Technologies Inc. | [Tractian Robotics Engineering Intern](https://startup.jobs/tractian-robotics-engineering-intern-tractian-technologies-inc-11512788?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | U.S. | Dec 29 |
 | Quantum Space | [Propulsion Engineering Intern](https://startup.jobs/propulsion-engineering-intern-quantum-space-11513314?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Hawthorne, California, U.S. | Dec 29 |
 | Cytrellis Biosystems | [Manager, Co-Op Marketing Programs](https://startup.jobs/manager-co-op-marketing-programs-cytrellis-biosystems-11502894?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (Wisconsin, U.S.) | Dec 29 |
 | Commonwealth Fusion Systems | [Intern - Microwave Engineer - Summer 2027](https://startup.jobs/intern-microwave-engineer-summer-2027-commonwealth-fusion-systems-11507295?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Massachusetts, U.S. | Dec 29 |
@@ -94,11 +95,8 @@ Internships, co-ops and working student jobs at startups. 1,776 open jobs from t
 | Graphon Labs | [Engineering Intern](https://startup.jobs/engineering-intern-graphon-labs-11379330?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | San Francisco, California, U.S. | Dec 28 |
 | XDR Radiology | [Sales Development Intern - Summer 2027](https://startup.jobs/sales-development-intern-summer-2027-xdr-radiology-11497576?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Los Angeles, California, U.S. | Dec 28 |
 | XDR Radiology | [Marketing Intern - Summer 2027](https://startup.jobs/marketing-intern-summer-2027-xdr-radiology-11497575?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Los Angeles, California, U.S. | Dec 28 |
-| Celsius | [Field Sales Internship - Tampa](https://startup.jobs/field-sales-internship-tampa-celsius-com-11490676?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Tampa, Florida, U.S. | Dec 28 |
 | Celsius | [Field Sales Internship - Philadelphia](https://startup.jobs/field-sales-internship-philadelphia-celsius-com-11490675?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (Philadelphia, Pennsylvania, U.S.) | Dec 28 |
 | Celsius | [Field Sales Internship - Dallas](https://startup.jobs/field-sales-internship-dallas-celsius-com-11490674?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (Dallas, Texas, U.S.) | Dec 28 |
-| Celsius | [Field Sales Internship - Boca Raton](https://startup.jobs/field-sales-internship-boca-raton-celsius-com-11490673?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Florida, U.S. | Dec 28 |
-| Celsius | [Field Sales Intern - Los Angeles](https://startup.jobs/field-sales-intern-los-angeles-celsius-com-11490672?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Los Angeles, California, U.S. | Dec 28 |
 | Redfin | [Counterparty Risk Management Intern - Summer 2027](https://startup.jobs/counterparty-risk-management-intern-summer-2027-redfin-corporation-11479752?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Detroit, Michigan, U.S. | Dec 28 |
 | Ascendis Pharma | [Summer Intern - Ascendis 2027](https://startup.jobs/summer-intern-ascendis-2027-ascendis-pharma-11474663?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | New Jersey, U.S. | Dec 28 |
 | Rennscot MFG | [Subtractive Manufacturing Engineering Co-Op - Summer 2027](https://startup.jobs/subtractive-manufacturing-engineering-co-op-summer-2027-rennscot-mfg-11470799?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Massachusetts, U.S. | Dec 28 |
@@ -211,6 +209,7 @@ Internships, co-ops and working student jobs at startups. 1,776 open jobs from t
 | Global Foundries | [Site Design / Space Planning Intern (Summer 2027)](https://startup.jobs/site-design-space-planning-intern-summer-2027-global-foundries-11421993?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | New York, U.S. | Dec 21 |
 | Warp | [Scientist, Chemistry Internship](https://startup.jobs/scientist-chemistry-internship-warp-xyz-11389857?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | California, U.S. | Dec 21 |
 | Iris Technology | [Engineering Internship 2027](https://startup.jobs/engineering-internship-2027-iris-technology-corp-11136034?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Irvine, California, U.S. | Dec 21 |
+| Celsius | [Accounting Internship](https://startup.jobs/accounting-internship-celsius-com-11108305?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Florida, U.S. | Dec 21 |
 | Redfin | [Event Production Intern - Summer 2027](https://startup.jobs/event-production-intern-summer-2027-redfin-corporation-11105472?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Detroit, Michigan, U.S. | Dec 21 |
 | Insulet | [Intern, Product Analytics: June-August 2027 (Hybrid)](https://startup.jobs/intern-product-analytics-june-august-2027-hybrid-insulet-corporation-11105231?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (Massachusetts, U.S.) | Dec 21 |
 | Cowboy Space Corp. | [Finance Manager Intern](https://startup.jobs/finance-manager-intern-cowboy-space-corp-11105105?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | U.S. | Dec 21 |
@@ -281,7 +280,6 @@ Internships, co-ops and working student jobs at startups. 1,776 open jobs from t
 | Boston Dynamics | [Software Intern, AI/ML — Logistics Robotics, Atlas Team](https://startup.jobs/software-intern-ai-ml-logistics-robotics-atlas-team-boston-dynamics-inc-11086271?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Waltham, Massachusetts, U.S. | Dec 18 |
 | Boston Dynamics | [Software Intern, AI/ML — Logistics Robotics, Stretch Team](https://startup.jobs/software-intern-ai-ml-logistics-robotics-stretch-team-boston-dynamics-inc-11086269?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Waltham, Massachusetts, U.S. | Dec 18 |
 | Boston Dynamics | [Software Intern, General Software - Logistics Robotics, Stretch Team](https://startup.jobs/software-intern-general-software-logistics-robotics-stretch-team-boston-dynamics-inc-11086268?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Waltham, Massachusetts, U.S. | Dec 18 |
-| Umbra | [Engineering Internship Opportunities (2027)](https://startup.jobs/engineering-internship-opportunities-2027-umbra-company-11082481?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | California, U.S. | Dec 18 |
 | Pika | [Growth Analytics Intern, Applied AI](https://startup.jobs/growth-analytics-intern-applied-ai-pika-11080004?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Palo Alto, California, U.S. | Dec 18 |
 | Wattpad | [\[WEBTOON\] Influencer Marketing Intern](https://startup.jobs/webtoon-influencer-marketing-intern-wattpad-11084076?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | El Segundo, California, U.S. | Dec 17 |
 | Wattpad | [\[WEBTOON\] Social Media Intern](https://startup.jobs/webtoon-social-media-intern-wattpad-11084078?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | El Segundo, California, U.S. | Dec 17 |
@@ -291,16 +289,11 @@ Internships, co-ops and working student jobs at startups. 1,776 open jobs from t
 | Sports Reference | [Sports Reference 2027 Summer Internship](https://startup.jobs/sports-reference-2027-summer-internship-sports-reference-11082782?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (U.S.) | Dec 17 |
 | Whisker | [Consumer Insights Summer Intern](https://startup.jobs/consumer-insights-summer-intern-whisker-11086452?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Michigan, U.S. | Dec 17 |
 | Whisker | [Sourcing \& Logistics Summer Intern](https://startup.jobs/sourcing-logistics-summer-intern-whisker-11086453?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Michigan, U.S. | Dec 17 |
-| WEG Electric | [Project Management Intern](https://startup.jobs/project-management-intern-weg-electric-corp-11086744?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | U.S. | Dec 17 |
-| WEG Electric | [Logistics \& Supply Chain Intern](https://startup.jobs/logistics-supply-chain-intern-weg-electric-corp-11086745?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | U.S. | Dec 17 |
-| WEG Electric | [Manufacturing Process Improvement Intern](https://startup.jobs/manufacturing-process-improvement-intern-weg-electric-corp-11086746?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | U.S. | Dec 17 |
 | Arcesium | [Corporate Marketing Intern](https://startup.jobs/corporate-marketing-intern-arcesium-llc-11085097?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | New York, U.S. | Dec 17 |
 | CodeHS | [Summer Curriculum Development Intern](https://startup.jobs/summer-curriculum-development-intern-codehs-company-11153087?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Chicago, Illinois, U.S. | Dec 17 |
 | Planet | [Intern, Edge AI](https://startup.jobs/intern-edge-ai-planetlabs-11082644?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | San Francisco, California, U.S. | Dec 17 |
 | CodeHS | [Summer Marketing Intern](https://startup.jobs/summer-marketing-intern-codehs-company-11153088?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Chicago, Illinois, U.S. | Dec 17 |
 | Whirlpool Corporation | [The Possibilities at Home (P\@TH) Internship - May 2027](https://startup.jobs/the-possibilities-at-home-pth-internship-may-2027-whirlpool-corporation-11403746?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Michigan, U.S. | Dec 17 |
-| WEG Electric | [Industrial Engineering Intern](https://startup.jobs/industrial-engineering-intern-weg-electric-corp-11086750?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | U.S. | Dec 17 |
-| WEG Electric | [Application Engineering Intern](https://startup.jobs/application-engineering-intern-weg-electric-corp-11086751?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | U.S. | Dec 17 |
 | Vulcan Elements | [Sustainability Intern](https://startup.jobs/sustainability-intern-vulcan-elements-11078832?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | North Carolina, U.S. | Dec 17 |
 | Planet | [Intern, Geometric Software Engineer](https://startup.jobs/intern-geometric-software-engineer-planetlabs-11082647?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | San Francisco, California, U.S. | Dec 17 |
 | Planet | [Intern, Total Rewards](https://startup.jobs/intern-total-rewards-planetlabs-11082652?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | San Francisco, California, U.S. | Dec 17 |
@@ -765,10 +758,6 @@ Internships, co-ops and working student jobs at startups. 1,776 open jobs from t
 | Machinify | [Finance and Accounting Internship - Summer of 2027](https://startup.jobs/finance-and-accounting-internship-summer-of-2027-machinify-company-10928943?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | U.S. | Dec 1 |
 | Bandwidth | [Data Platform Engineer Intern - Summer 2027](https://startup.jobs/data-platform-engineer-intern-summer-2027-bandwidth-2-10925990?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Raleigh, North Carolina, U.S. | Dec 1 |
 | INFICON | [Legal Intern - Summer 2027](https://startup.jobs/legal-intern-summer-2027-inficon-10919717?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | New York, U.S. | Dec 1 |
-| Robinhood | [Internal Communications Intern (Summer 2027)](https://startup.jobs/internal-communications-intern-summer-2027-robinhoodapp-10930750?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | New York, U.S. | Dec 1 |
-| Robinhood | [Product Design Intern (Summer 2027)](https://startup.jobs/product-design-intern-summer-2027-robinhoodapp-10916461?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | New York, U.S. | Dec 1 |
-| Robinhood | [Investor Relations Intern (Summer 2027)](https://startup.jobs/investor-relations-intern-summer-2027-robinhoodapp-10916456?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | New York, U.S. | Dec 1 |
-| Airbnb | [Legal Intern, Tax](https://startup.jobs/legal-intern-tax-airbnb-10926378?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (U.S.) | Dec 1 |
 
 ## Germany
 
@@ -1058,16 +1047,12 @@ Internships, co-ops and working student jobs at startups. 1,776 open jobs from t
 | Constellr GmbH | [Working Student - Tech Exec Team](https://startup.jobs/working-student-tech-exec-team-constellr-gmbh-11367327?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Munich, Germany | Dec 1 |
 | shipzero | [Working Student Data Engineering](https://startup.jobs/working-student-data-engineering-f-m-d-shipzero-10925316?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Hamburg, Germany | Dec 1 |
 | Constellr GmbH | [Working Student - Tech Project Management](https://startup.jobs/working-student-tech-project-management-constellr-gmbh-11367335?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Munich, Germany | Dec 1 |
-| Flightright Group | [Werkstudent - Social Media Marketing](https://startup.jobs/werkstudent-social-media-marketing-x-w-m-flightright-group-10918753?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Berlin, Germany | Dec 1 |
-| BRAINEFFECT | [Praktikum Influencer Marketing DACH - TikTok](https://startup.jobs/praktikum-influencer-marketing-dach-tiktok-w-m-d-braineffect-10917388?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Berlin, Germany | Dec 1 |
-| The Quality Group | [Intern - Business Insights \& Analytics Consultant](https://startup.jobs/intern-business-insights-analytics-consultant-gn-the-quality-group-10923882?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Hamburg, Germany | Dec 1 |
-| Constellr GmbH | [Working Student - Ops IT](https://startup.jobs/working-student-ops-it-constellr-gmbh-11367315?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Munich, Germany | Dec 1 |
-| Quantum-Systems | [Working Student – Wire Harness Engineering](https://startup.jobs/working-student-wire-harness-engineering-m-f-d-quantum-systems-gmbh-10930110?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Germany | Dec 1 |
 
 ## France
 
 | Company | Job | Location | Posted |
 | --- | --- | --- | --- |
+| BlaBlaCar | [Content Associate (6-Month Internship)](https://startup.jobs/content-associate-6-month-internship-blablacar-3-11513418?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Paris, France | Dec 30 |
 | Unit4 | [BDR French Mid-Market Intern/Alternance (Unit4 - Napta)](https://startup.jobs/bdr-french-mid-market-intern-alternance-unit4-napta-unit4-11513157?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Paris, France | Dec 30 |
 | Unit4 | [BDR UK \& International Intern/Alternance (Unit4 - Napta)](https://startup.jobs/bdr-uk-international-intern-alternance-unit4-napta-unit4-11513158?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Paris, France | Dec 30 |
 | Jus Mundi | [Office \& Executive Support Intern](https://startup.jobs/office-executive-support-intern-jus-mundi-sas-11495122?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Paris, France | Dec 29 |
@@ -1157,7 +1142,6 @@ Internships, co-ops and working student jobs at startups. 1,776 open jobs from t
 | Neoplants | [Data Scientist / Engineer Intern](https://startup.jobs/data-scientist-engineer-intern-neoplants-11384893?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | France | Dec 8 |
 | LOOK UP SPACE | [Stage – Développement d’interfaces Outils d'industrialisation](https://startup.jobs/stage-developpement-dinterfaces-outils-dindustrialisation-h-f-sas-look-up-space-10992500?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | France | Dec 8 |
 | EGYM | [Marketing \& Social Media Assistant - Stage](https://startup.jobs/marketing-social-media-assistant-stage-m-f-d-egym-com-11333327?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Paris, France | Dec 8 |
-| Murex | [INTERNSHIP 2027 - Software Engineer Java](https://startup.jobs/internship-2027-software-engineer-java-mvnm-murex-vietnam-company-l-11237732?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Paris, France | Dec 8 |
 | Arteris | [Stage Ingénieur - Génération automatique de scénarios de couverture fonctionnelle](https://startup.jobs/stage-ingenieur-generation-automatique-de-scenarios-de-couverture-fonctionnelle-h-f-arteris-10997430?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | France | Dec 8 |
 | Harmattan AI | [Manufacturing Operations Intern](https://startup.jobs/manufacturing-operations-intern-harmattan-ai-10991685?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Paris, France | Dec 8 |
 | Akur8 | [AI Engineer Internship](https://startup.jobs/ai-engineer-internship-akur8-10989691?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Paris, France | Dec 8 |
@@ -1182,7 +1166,6 @@ Internships, co-ops and working student jobs at startups. 1,776 open jobs from t
 | Nūmi | [Founder Associate Intern](https://startup.jobs/founder-associate-intern-numi-11244524?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Paris, France | Dec 2 |
 | Cheerz | [Stagiaire UI/UX Designer](https://startup.jobs/stagiaire-ui-ux-designer-f-m-cheerz-10923088?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Paris, France | Dec 1 |
 | Akuo | [Stagiaire Développement/Business](https://startup.jobs/stagiaire-developpement-business-akuo-10931171?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | France | Dec 1 |
-| Aircall | [Sales Intern - DACH Market (6 months)](https://startup.jobs/sales-intern-dach-market-6-months-aircallio-inc-11177860?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Paris, France | Dec 1 |
 
 ## Canada
 
@@ -1306,7 +1289,6 @@ Internships, co-ops and working student jobs at startups. 1,776 open jobs from t
 | NPS Prism | [Intern, NPS Prism](https://startup.jobs/intern-nps-prism-nps-prism-10932829?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Gurugram, India | Dec 2 |
 | Orange Health Labs | [Intern- Dispatch Officer](https://startup.jobs/intern-dispatch-officer-orange-health-labs-11247610?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Bengaluru, India | Dec 1 |
 | Aftershoot | [Talent Acquisition Intern](https://startup.jobs/talent-acquisition-intern-aftershoot-11423879?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | India | Dec 1 |
-| Wayground | [Software Engineer, Intern](https://startup.jobs/software-engineer-intern-wayground-formerly-quizizz-10918852?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Bengaluru, India | Dec 1 |
 
 ## Singapore
 
@@ -1325,7 +1307,6 @@ Internships, co-ops and working student jobs at startups. 1,776 open jobs from t
 | Carousell Group | [Operations Intern](https://startup.jobs/operations-intern-carousell-group-11393486?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Singapore | Dec 28 |
 | Stranger Soccer | [Customer Experience and Growth Intern](https://startup.jobs/customer-experience-and-growth-intern-stranger-soccer-11399375?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Singapore | Dec 28 |
 | Grab | [Intern, Talent Acquisition](https://startup.jobs/intern-talent-acquisition-grab-11121423?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Singapore, Singapore | Dec 23 |
-| Carousell Group | [Marketing Intern (Luxury)](https://startup.jobs/marketing-intern-luxury-carousell-group-11217435?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Singapore | Dec 22 |
 | Univers | [Forward Deployed Engineer Intern (Start January)](https://startup.jobs/forward-deployed-engineer-intern-start-january-univers-2-11364079?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Singapore | Dec 22 |
 | Thunes | [Field Marketing Intern (Asia)](https://startup.jobs/field-marketing-intern-asia-thunes-11114904?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Singapore, Singapore | Dec 22 |
 | Coda | [Payments Data and Automation Intern](https://startup.jobs/payments-data-and-automation-intern-coda-co-11115643?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Singapore | Dec 22 |
@@ -1623,6 +1604,7 @@ Internships, co-ops and working student jobs at startups. 1,776 open jobs from t
 
 | Company | Job | Location | Posted |
 | --- | --- | --- | --- |
+| Carousell Group | [Product Management Intern](https://startup.jobs/product-management-intern-carousell-group-11515663?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Vietnam | Dec 30 |
 | OPSWAT | [Information Security Awareness Intern](https://startup.jobs/information-security-awareness-intern-opswat-11503492?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Vietnam | Dec 29 |
 | OPSWAT | [Security Operations Intern](https://startup.jobs/security-operations-intern-opswat-11503493?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Vietnam | Dec 29 |
 | OPSWAT | [Cloud Security Engineering Intern](https://startup.jobs/cloud-security-engineering-intern-opswat-11503490?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Vietnam | Dec 29 |
@@ -1746,6 +1728,22 @@ Internships, co-ops and working student jobs at startups. 1,776 open jobs from t
 | Fortive | [HR Intern](https://startup.jobs/hr-intern-fortive-com-10979406?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Poland | Dec 7 |
 | Graphcore | [Cloud Software Engineering Intern](https://startup.jobs/cloud-software-engineering-intern-graphcore-10940581?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Poland | Dec 2 |
 
+## Portugal
+
+| Company | Job | Location | Posted |
+| --- | --- | --- | --- |
+| team.blue Global | [Recruitment Operations Intern](https://startup.jobs/recruitment-operations-intern-teamblue-global-11514957?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Lisbon, Portugal | Dec 30 |
+| GetVocal AI | [AI Agent Engineer Intern - Portugal (Estágio IEFP)](https://startup.jobs/ai-agent-engineer-intern-portugal-estagio-iefp-getvocal-ai-11125142?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Lisbon, Portugal | Dec 23 |
+| Indie Campers | [Regional Operations Excellence – Intern (Italian Speaker)](https://startup.jobs/regional-operations-excellence-intern-italian-speaker-indie-campers-linkedin-11162092?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Lisbon, Portugal | Dec 18 |
+| Indie Campers | [Regional Operations Excellence – Intern (French Speaker) \| Lisbon-Based](https://startup.jobs/regional-operations-excellence-intern-french-speaker-lisbon-based-indie-campers-linkedin-11162086?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Lisbon, Portugal | Dec 18 |
+| Indie Campers | [Regional Operations Excellence – Intern](https://startup.jobs/regional-operations-excellence-intern-indie-campers-linkedin-11162080?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Lisbon, Portugal | Dec 18 |
+| Indie Campers | [Logistics Operations - Internship](https://startup.jobs/logistics-operations-internship-indie-campers-linkedin-11161935?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Lisbon, Portugal | Dec 18 |
+| Indie Campers | [Fleet Operations \& Logistics Internship (Italian Speaker) / Lisbon Based](https://startup.jobs/fleet-operations-logistics-internship-italian-speaker-lisbon-based-indie-campers-linkedin-11161779?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Lisbon, Portugal | Dec 18 |
+| Emma | [Production Process Intern](https://startup.jobs/production-process-intern-emma-11068285?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Lisbon, Portugal | Dec 16 |
+| Emma | [Growth Strategy Intern](https://startup.jobs/growth-strategy-intern-emma-11056102?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Lisbon, Portugal | Dec 15 |
+| Solen Software Group | [Finance Internship](https://startup.jobs/finance-internship-solen-software-group-11002908?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (Lisbon, Portugal) | Dec 9 |
+| Unit4 | [People Experience Advisor Intern](https://startup.jobs/people-experience-advisor-intern-unit4-10962046?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Lisbon, Portugal | Dec 4 |
+
 ## Italy
 
 | Company | Job | Location | Posted |
@@ -1761,25 +1759,13 @@ Internships, co-ops and working student jobs at startups. 1,776 open jobs from t
 | Doctolib | [Operations Intern](https://startup.jobs/operations-intern-x-f-m-doctolib-com-10953940?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Milan, Italy | Dec 3 |
 | Speexx | [Business Development Representative Intern - Rome](https://startup.jobs/business-development-representative-intern-rome-m-f-d-speexx-10941883?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Italy | Dec 2 |
 
-## Portugal
-
-| Company | Job | Location | Posted |
-| --- | --- | --- | --- |
-| GetVocal AI | [AI Agent Engineer Intern - Portugal (Estágio IEFP)](https://startup.jobs/ai-agent-engineer-intern-portugal-estagio-iefp-getvocal-ai-11125142?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Lisbon, Portugal | Dec 23 |
-| Indie Campers | [Regional Operations Excellence – Intern (Italian Speaker)](https://startup.jobs/regional-operations-excellence-intern-italian-speaker-indie-campers-linkedin-11162092?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Lisbon, Portugal | Dec 18 |
-| Indie Campers | [Regional Operations Excellence – Intern (French Speaker) \| Lisbon-Based](https://startup.jobs/regional-operations-excellence-intern-french-speaker-lisbon-based-indie-campers-linkedin-11162086?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Lisbon, Portugal | Dec 18 |
-| Indie Campers | [Regional Operations Excellence – Intern](https://startup.jobs/regional-operations-excellence-intern-indie-campers-linkedin-11162080?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Lisbon, Portugal | Dec 18 |
-| Indie Campers | [Logistics Operations - Internship](https://startup.jobs/logistics-operations-internship-indie-campers-linkedin-11161935?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Lisbon, Portugal | Dec 18 |
-| Indie Campers | [Fleet Operations \& Logistics Internship (Italian Speaker) / Lisbon Based](https://startup.jobs/fleet-operations-logistics-internship-italian-speaker-lisbon-based-indie-campers-linkedin-11161779?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Lisbon, Portugal | Dec 18 |
-| Emma | [Production Process Intern](https://startup.jobs/production-process-intern-emma-11068285?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Lisbon, Portugal | Dec 16 |
-| Emma | [Growth Strategy Intern](https://startup.jobs/growth-strategy-intern-emma-11056102?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Lisbon, Portugal | Dec 15 |
-| Solen Software Group | [Finance Internship](https://startup.jobs/finance-internship-solen-software-group-11002908?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (Lisbon, Portugal) | Dec 9 |
-| Unit4 | [People Experience Advisor Intern](https://startup.jobs/people-experience-advisor-intern-unit4-10962046?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Lisbon, Portugal | Dec 4 |
-
 ## Everywhere else
 
 | Company | Job | Location | Posted |
 | --- | --- | --- | --- |
+| XTB | [Accounting Intern](https://startup.jobs/accounting-intern-xtb-com-11511339?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Chile | Dec 30 |
+| XTB | [Marketing Internship](https://startup.jobs/marketing-internship-xtb-com-11511340?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Chile | Dec 30 |
+| Murex | [Integrations Internship](https://startup.jobs/integrations-internship-mvnm-murex-vietnam-company-l-11516369?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Chile | Dec 30 |
 | Infobip | [Solution Engineering Intern](https://startup.jobs/solution-engineering-intern-infobip-com-11514870?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Croatia | Dec 30 |
 | Glydways | [Autonomy Software Engineering Intern](https://startup.jobs/autonomy-software-engineering-intern-glydways-11513221?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote | Dec 29 |
 | Oterra | [Supply Chain Intern](https://startup.jobs/supply-chain-intern-oterra-11512669?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Peru | Dec 29 |
@@ -1916,5 +1902,3 @@ Internships, co-ops and working student jobs at startups. 1,776 open jobs from t
 | Jeeves | [Accounting Intern – Colombia](https://startup.jobs/accounting-intern-colombia-jeeves-10943668?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Colombia | Dec 1 |
 | SOUM | [Ecommerce Intern](https://startup.jobs/ecommerce-intern-soum-sa-11179428?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Saudi Arabia | Dec 1 |
 | SOUM | [Growth Intern (Supply \& Category Building)](https://startup.jobs/growth-intern-supply-category-building-soum-sa-11179430?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Saudi Arabia | Dec 1 |
-| Bitpanda | [Intern, Engineering](https://startup.jobs/intern-engineering-bitpanda-2-10926515?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Austria | Dec 1 |
-| Remerge | [Working Student/Part Time - Regional Operations](https://startup.jobs/working-student-part-time-regional-operations-remerge-company-10914723?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (South Korea) | Dec 1 |

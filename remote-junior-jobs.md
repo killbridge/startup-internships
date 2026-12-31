@@ -1,11 +1,11 @@
 # Remote junior jobs at startups
 
-Remote startup jobs for juniors, entry-level hires and new graduates. 72 open jobs from the last 30 days, updated December 31, 2026.
+Remote startup jobs for juniors, entry-level hires and new graduates. 71 open jobs from the last 30 days, updated December 31, 2026.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/remote-jobs?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs)
 
 - [United States](#united-states) (13)
-- [Everywhere else](#everywhere-else) (59)
+- [Everywhere else](#everywhere-else) (58)
 
 ## United States
 
@@ -54,7 +54,6 @@ Remote startup jobs for juniors, entry-level hires and new graduates. 72 open jo
 | Canonical | [Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu](https://startup.jobs/graduate-software-engineer-open-source-and-linux-canonical-ubuntu-canonical-11087139?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Home based - Worldwide) | Dec 18 |
 | Boosta | [Junior Quality and Billing Operations Specialist \| Edlight](https://startup.jobs/junior-quality-and-billing-operations-specialist-edlight-boosta-11365720?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Ukraine) | Dec 18 |
 | SKELAR | [Junior Marketing Operations ( Perfomance Team )](https://startup.jobs/junior-marketing-operations-perfomance-team-skelar-11088066?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Ukraine) | Dec 18 |
-| Wagepoint | [Junior Graphic Designer](https://startup.jobs/junior-graphic-designer-wagepoint-11083967?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Canada) | Dec 17 |
 | Centro.team | [Junior Sales Coordinator](https://startup.jobs/junior-sales-coordinator-centroteam-11080205?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote | Dec 17 |
 | Forwood Safety | [Junior DevOps Engineer](https://startup.jobs/junior-devops-engineer-forwood-safety-11070225?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Australia) | Dec 17 |
 | Veeva Systems | [Junior Tech Consultant - Graduate Program](https://startup.jobs/junior-tech-consultant-graduate-program-veevasystems-11081550?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Warsaw, Poland) | Dec 16 |

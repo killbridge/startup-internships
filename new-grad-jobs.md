@@ -1,12 +1,12 @@
 # New grad jobs at startups
 
-Startup jobs for people who just graduated or are about to. 113 open jobs from the last 30 days, updated December 31, 2026.
+Startup jobs for people who just graduated or are about to. 112 open jobs from the last 30 days, updated December 31, 2026.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs)
 
-- [United States](#united-states) (53)
-- [United Kingdom](#united-kingdom) (22)
-- [Everywhere else](#everywhere-else) (38)
+- [United States](#united-states) (54)
+- [United Kingdom](#united-kingdom) (21)
+- [Everywhere else](#everywhere-else) (37)
 
 ## United States
 
@@ -21,6 +21,7 @@ Startup jobs for people who just graduated or are about to. 113 open jobs from t
 | Shield | [Engineer I, Flight Test - New Grad](https://startup.jobs/engineer-i-flight-test-new-grad-6219-shield-4-11389968?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Diego, California, U.S. | Dec 24 |
 | GlobalFoundries | [Analyst, Data Systems and Automation (2027 New College Graduate)](https://startup.jobs/analyst-data-systems-and-automation-2027-new-college-graduate-globalfoundries-us-inc-11133874?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Austin, Texas, U.S. | Dec 24 |
 | Cerity Partners | [Client Service Associate \| New College Graduate 2027](https://startup.jobs/client-service-associate-new-college-graduate-2027-cerity-partners-management-l-2-11132989?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Virginia, U.S. | Dec 24 |
+| Databricks | [AI FDE (Forward Deployed Engineer) - New Grad (2027)](https://startup.jobs/ai-fde-forward-deployed-engineer-new-grad-2027-databricks-11131455?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | New York, U.S. | Dec 23 |
 | Cognitiv | [Software Engineer, ML Infrastructure (New Grad 2027)](https://startup.jobs/software-engineer-ml-infrastructure-new-grad-2027-cognitiv-company-11131226?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Mateo, California, U.S. | Dec 23 |
 | Global Foundries | [Reliability Engineering Lab Technician, Associates Degree (2027 New College Graduate)](https://startup.jobs/reliability-engineering-lab-technician-associates-degree-2027-new-college-graduate-global-foundries-11421972?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | New York, U.S. | Dec 22 |
 | Shield | [Engineer I, Software Test and Automation - New Grad](https://startup.jobs/engineer-i-software-test-and-automation-new-grad-6218-shield-4-11389992?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Diego, California, U.S. | Dec 22 |
@@ -91,7 +92,6 @@ Startup jobs for people who just graduated or are about to. 113 open jobs from t
 | Navantia UK | [Graduate Production Engineer](https://startup.jobs/graduate-production-engineer-navantiauk-10941259?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 2 |
 | Navantia UK | [Graduate Business Management Office (BMO - Methil)](https://startup.jobs/graduate-business-management-office-bmo-methil-navantiauk-10941260?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 2 |
 | Radius | [Graduate Management Development Programme](https://startup.jobs/graduate-management-development-programme-radius-limited-10928295?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 1 |
-| Radius | [Graduate C# Developer](https://startup.jobs/graduate-c-developer-radius-limited-10928296?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 1 |
 
 ## Everywhere else
 
@@ -134,4 +134,3 @@ Startup jobs for people who just graduated or are about to. 113 open jobs from t
 | Wincent | [Engineering Incubator for Final-Year Students and Fresh Graduates](https://startup.jobs/engineering-incubator-for-final-year-students-and-fresh-graduates-wincent-com-10991529?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Slovakia | Dec 8 |
 | Praetorian Aeronautics | [Graduate Engineering \| Expressions of Interest](https://startup.jobs/graduate-engineering-expressions-of-interest-praetorian-aeronautics-10982845?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Australia | Dec 7 |
 | Reolink | [Digital Advertising Executive(Entry-Level / Fresh Graduates)](https://startup.jobs/digital-advertising-executiveentry-level-fresh-graduates-reolink-10935192?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Kuala Lumpur, Malaysia | Dec 2 |
-| Fortive | [Early Career Electronic Technician](https://startup.jobs/early-career-electronic-technician-fortive-com-10924821?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Eindhoven, Netherlands | Dec 1 |
