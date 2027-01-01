@@ -1,11 +1,11 @@
 # Remote junior jobs at startups
 
-Remote startup jobs for juniors, entry-level hires and new graduates. 68 open jobs from the last 30 days, updated January 01, 2027.
+Remote startup jobs for juniors, entry-level hires and new graduates. 65 open jobs from the last 30 days, updated January 01, 2027.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/remote-jobs?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs)
 
 - [United States](#united-states) (10)
-- [Everywhere else](#everywhere-else) (58)
+- [Everywhere else](#everywhere-else) (55)
 
 ## United States
 
@@ -28,7 +28,6 @@ Remote startup jobs for juniors, entry-level hires and new graduates. 68 open jo
 | --- | --- | --- | --- |
 | Datavant | [Health Information Specialist I-Entry Level-9233](https://startup.jobs/health-information-specialist-i-entry-level-9233-datavant-company-11497440?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Georgia, South Carolina) | Dec 29 |
 | Evoplay Games | [Junior Accountant](https://startup.jobs/junior-accountant-evoplay-games-11497657?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote | Dec 29 |
-| Burt Intelligence | [Solutions Engineer (Junior) Philippines](https://startup.jobs/solutions-engineer-junior-philippines-burt-intelligence-11496718?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Philippines) | Dec 29 |
 | Fresh Prints | [Influencer Marketing Coordinator (Jr. Associate)](https://startup.jobs/influencer-marketing-coordinator-jr-associate-fresh-prints-11468353?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Philippines) | Dec 28 |
 | Scispot | [Junior AI Automation Engineer](https://startup.jobs/junior-ai-automation-engineer-scispot-11440894?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote | Dec 28 |
 | 87seconds Group | [Junior Product Owner](https://startup.jobs/junior-product-owner-m-f-87seconds-group-11325232?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (France) | Dec 27 |
@@ -72,7 +71,6 @@ Remote startup jobs for juniors, entry-level hires and new graduates. 68 open jo
 | WeLearn | [Junior Paid Ads Specialist](https://startup.jobs/junior-paid-ads-specialist-welearn-11001912?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Latam) | Dec 9 |
 | ecosio | [Junior Sales Representative - DACH](https://startup.jobs/junior-sales-representative-dach-ecosio-company-11002102?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (United Kingdom) | Dec 9 |
 | ecosio | [Junior Sales Representative - German Speaker](https://startup.jobs/junior-sales-representative-german-speaker-f-m-d-ecosio-company-11002103?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (United Kingdom) | Dec 9 |
-| Acturis | [Junior Insurance Technology Sales Executive](https://startup.jobs/junior-insurance-technology-sales-executive-homepage-206-10996833?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Canada) | Dec 9 |
 | 3 Oaks Gaming | [Junior Manual QA Engineer](https://startup.jobs/junior-manual-qa-engineer-3-oaks-gaming-11001209?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Slovakia) | Dec 9 |
 | 1KOMMA5° | [Junior Technical B2B Support / Elektrotechnik im Innendienst](https://startup.jobs/junior-technical-b2b-support-elektrotechnik-im-innendienst-m-w-d-1komma5-10992153?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote | Dec 8 |
 | Emerging Travel Group | [Junior Reconciliation Specialist](https://startup.jobs/junior-reconciliation-specialist-emerging-travel-group-10996066?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Kazakhstan) | Dec 8 |
@@ -83,4 +81,3 @@ Remote startup jobs for juniors, entry-level hires and new graduates. 68 open jo
 | B2spin | [Junior Accountant](https://startup.jobs/junior-accountant-b2spin-10947268?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Philippines) | Dec 3 |
 | TripleTen | [Asesor/a Junior de Ventas Educativas \| Inicia tu carrera en TripleTen](https://startup.jobs/asesor-a-junior-de-ventas-educativas-inicia-tu-carrera-en-tripleten-tripleten-10940936?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Mexico) | Dec 2 |
 | TripleTen | [Asesor/a Junior de Ventas Educativas \| Inicia tu carrera en TripleTen](https://startup.jobs/asesor-a-junior-de-ventas-educativas-inicia-tu-carrera-en-tripleten-tripleten-10940935?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Colombia) | Dec 2 |
-| Jitterbit | [Analista de Sucesso do Cliente Jr/Pl](https://startup.jobs/analista-de-sucesso-do-cliente-jr-pl-jitterbit-10941459?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (São Paulo, Brazil) | Dec 2 |

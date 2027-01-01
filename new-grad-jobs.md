@@ -1,11 +1,11 @@
 # New grad jobs at startups
 
-Startup jobs for people who just graduated or are about to. 105 open jobs from the last 30 days, updated January 01, 2027.
+Startup jobs for people who just graduated or are about to. 102 open jobs from the last 30 days, updated January 01, 2027.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs)
 
-- [United States](#united-states) (51)
-- [United Kingdom](#united-kingdom) (20)
+- [United States](#united-states) (50)
+- [United Kingdom](#united-kingdom) (18)
 - [Everywhere else](#everywhere-else) (34)
 
 ## United States
@@ -62,7 +62,6 @@ Startup jobs for people who just graduated or are about to. 105 open jobs from t
 | Shield | [Engineer I, Software Integration - New Grad](https://startup.jobs/engineer-i-software-integration-new-grad-6214-shield-4-11389990?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Diego, California, U.S. | Dec 7 |
 | Astro Mechanica | [Airframe Build Engineer (Early Career)](https://startup.jobs/airframe-build-engineer-early-career-astro-mechanica-10971162?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Francisco, California, U.S. | Dec 4 |
 | Genius AI | [Customer Support Expert - New Grad](https://startup.jobs/customer-support-expert-new-grad-genius-ai-11246606?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Remote (U.S.) | Dec 3 |
-| Nano Nuclear Energy | [Early Career Professionals - Graduating 2027](https://startup.jobs/early-career-professionals-graduating-2027-nano-nuclear-energy-11482743?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Illinois, U.S. | Dec 2 |
 
 ## United Kingdom
 
@@ -86,8 +85,6 @@ Startup jobs for people who just graduated or are about to. 105 open jobs from t
 | Energyline | [Graduate Cable Engineer](https://startup.jobs/graduate-cable-engineer-energyline-10996371?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Manchester, United Kingdom | Dec 9 |
 | Abound | [Graduate Talent Acquisition Partner – Business \& Operations](https://startup.jobs/graduate-talent-acquisition-partner-business-operations-getabound-com-10963139?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | London, United Kingdom | Dec 4 |
 | Octopus Legacy | [Graduate Customer Success Specialist](https://startup.jobs/graduate-customer-success-specialist-octopus-legacy-11380580?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | London, United Kingdom | Dec 3 |
-| Navantia UK | [Graduate Production Engineer](https://startup.jobs/graduate-production-engineer-navantiauk-10941259?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 2 |
-| Navantia UK | [Graduate Business Management Office (BMO - Methil)](https://startup.jobs/graduate-business-management-office-bmo-methil-navantiauk-10941260?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | United Kingdom | Dec 2 |
 
 ## Everywhere else
 
