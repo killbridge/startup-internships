@@ -1,10 +1,10 @@
 # Remote junior jobs at startups
 
-Remote startup jobs for juniors, entry-level hires and new graduates. 69 open jobs from the last 30 days, updated December 31, 2026.
+Remote startup jobs for juniors, entry-level hires and new graduates. 68 open jobs from the last 30 days, updated January 01, 2027.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/remote-jobs?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs)
 
-- [United States](#united-states) (11)
+- [United States](#united-states) (10)
 - [Everywhere else](#everywhere-else) (58)
 
 ## United States
@@ -13,7 +13,6 @@ Remote startup jobs for juniors, entry-level hires and new graduates. 69 open jo
 | --- | --- | --- | --- |
 | One10 | [Junior DevOps Engineer](https://startup.jobs/junior-devops-engineer-le103-one10-llc-11497668?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Minneapolis, Minnesota, U.S.) | Dec 29 |
 | Zendesk | [Junior Forward Deployed Engineer](https://startup.jobs/junior-forward-deployed-engineer-zendesk-inc-11497484?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Texas, U.S.) | Dec 29 |
-| Nabi | [Nabi Registered Dietitian – Early Career (Part-Time)](https://startup.jobs/nabi-registered-dietitian-early-career-part-time-nabi-11460559?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (U.S.) | Dec 28 |
 | Roamarae Global Travel | [Work From Home Travel Consultant (Entry-Level Friendly)](https://startup.jobs/work-from-home-travel-consultant-entry-level-friendly-roamarae-global-travel-11275424?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Florida, U.S.) | Dec 26 |
 | VetsEZ | [Junior ICAM Engineer (Remote Opportunity)](https://startup.jobs/junior-icam-engineer-remote-opportunity-vetsez-11084055?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (South Carolina, U.S.) | Dec 18 |
 | Gauntlet Networks | [Software Engineer (Early Career)](https://startup.jobs/software-engineer-early-career-gauntlet-networks-11075893?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Los Angeles, California, U.S.) | Dec 17 |
