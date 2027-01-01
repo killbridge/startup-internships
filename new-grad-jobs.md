@@ -1,12 +1,12 @@
 # New grad jobs at startups
 
-Startup jobs for people who just graduated or are about to. 106 open jobs from the last 30 days, updated January 01, 2027.
+Startup jobs for people who just graduated or are about to. 105 open jobs from the last 30 days, updated January 01, 2027.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs)
 
 - [United States](#united-states) (51)
 - [United Kingdom](#united-kingdom) (20)
-- [Everywhere else](#everywhere-else) (35)
+- [Everywhere else](#everywhere-else) (34)
 
 ## United States
 
@@ -105,7 +105,6 @@ Startup jobs for people who just graduated or are about to. 106 open jobs from t
 | Reolink | [Graphic Designer（Entry-Level / Fresh Graduates）](https://startup.jobs/graphic-designerentry-level-fresh-graduates-reolink-11103069?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Kuala Lumpur, Malaysia | Dec 21 |
 | Palantir Technologies | [Forward Deployed Software Engineer, New Grad - Commercial](https://startup.jobs/forward-deployed-software-engineer-new-grad-commercial-palantir-11091491?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Warsaw, Poland | Dec 18 |
 | Canonical | [Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu](https://startup.jobs/graduate-software-engineer-open-source-and-linux-canonical-ubuntu-canonical-11087139?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Remote (Home based - Worldwide) | Dec 18 |
-| Da Vinci | [Graduate Trading Investigations Analyst](https://startup.jobs/graduate-trading-investigations-analyst-da-vinci-company-11152560?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Amsterdam, Netherlands | Dec 17 |
 | Edenred | [EDENSTEP - Edenred's Graduate Program (V.I.E Contract)](https://startup.jobs/edenstep-edenreds-graduate-program-vie-contract-edenred-france-company-11081895?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | France | Dec 17 |
 | Veeva Systems | [Junior Tech Consultant - Graduate Program](https://startup.jobs/junior-tech-consultant-graduate-program-veevasystems-11081550?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Remote (Warsaw, Poland) | Dec 16 |
 | InnovationTeam | [Junior IT Project Management Specialist - Saudi National (Fresh Graduate)](https://startup.jobs/junior-it-project-management-specialist-saudi-national-fresh-graduate-innovationteam-11070448?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Saudi Arabia | Dec 16 |
