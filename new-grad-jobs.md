@@ -1,12 +1,12 @@
 # New grad jobs at startups
 
-Startup jobs for people who just graduated or are about to. 107 open jobs from the last 30 days, updated January 01, 2027.
+Startup jobs for people who just graduated or are about to. 106 open jobs from the last 30 days, updated January 01, 2027.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs)
 
 - [United States](#united-states) (51)
 - [United Kingdom](#united-kingdom) (20)
-- [Everywhere else](#everywhere-else) (36)
+- [Everywhere else](#everywhere-else) (35)
 
 ## United States
 
@@ -128,4 +128,3 @@ Startup jobs for people who just graduated or are about to. 107 open jobs from t
 | Samlino Group | [Technology Graduate Program - Samlino Group](https://startup.jobs/technology-graduate-program-samlino-group-samlino-group-11037215?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Lisbon, Portugal | Dec 13 |
 | Wincent | [Engineering Incubator for Final-Year Students and Fresh Graduates](https://startup.jobs/engineering-incubator-for-final-year-students-and-fresh-graduates-wincent-com-10991529?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Slovakia | Dec 8 |
 | Praetorian Aeronautics | [Graduate Engineering \| Expressions of Interest](https://startup.jobs/graduate-engineering-expressions-of-interest-praetorian-aeronautics-10982845?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Australia | Dec 7 |
-| Reolink | [Digital Advertising Executive(Entry-Level / Fresh Graduates)](https://startup.jobs/digital-advertising-executiveentry-level-fresh-graduates-reolink-10935192?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Kuala Lumpur, Malaysia | Dec 2 |
