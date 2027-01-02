@@ -1,11 +1,11 @@
 # New grad jobs at startups
 
-Startup jobs for people who just graduated or are about to. 100 open jobs from the last 30 days, updated January 02, 2027.
+Startup jobs for people who just graduated or are about to. 99 open jobs from the last 30 days, updated January 02, 2027.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs)
 
 - [United States](#united-states) (48)
-- [United Kingdom](#united-kingdom) (18)
+- [United Kingdom](#united-kingdom) (17)
 - [Everywhere else](#everywhere-else) (34)
 
 ## United States
@@ -82,7 +82,6 @@ Startup jobs for people who just graduated or are about to. 100 open jobs from t
 | Vortexa | [Graduate Energy Market Analyst - September 2027 Start](https://startup.jobs/graduate-energy-market-analyst-september-2027-start-vortexa-11013566?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | London, United Kingdom | Dec 10 |
 | Energyline | [Graduate Cable Engineer](https://startup.jobs/graduate-cable-engineer-energyline-10996371?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Manchester, United Kingdom | Dec 9 |
 | Abound | [Graduate Talent Acquisition Partner – Business \& Operations](https://startup.jobs/graduate-talent-acquisition-partner-business-operations-getabound-com-10963139?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | London, United Kingdom | Dec 4 |
-| Octopus Legacy | [Graduate Customer Success Specialist](https://startup.jobs/graduate-customer-success-specialist-octopus-legacy-11380580?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | London, United Kingdom | Dec 3 |
 
 ## Everywhere else
 
