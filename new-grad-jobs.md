@@ -1,10 +1,10 @@
 # New grad jobs at startups
 
-Startup jobs for people who just graduated or are about to. 102 open jobs from the last 30 days, updated January 01, 2027.
+Startup jobs for people who just graduated or are about to. 101 open jobs from the last 30 days, updated January 02, 2027.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs)
 
-- [United States](#united-states) (50)
+- [United States](#united-states) (49)
 - [United Kingdom](#united-kingdom) (18)
 - [Everywhere else](#everywhere-else) (34)
 
@@ -61,7 +61,6 @@ Startup jobs for people who just graduated or are about to. 102 open jobs from t
 | Old Mission | [ETF Sales Trader - 2027 Graduate Program (August Start)](https://startup.jobs/etf-sales-trader-2027-graduate-program-august-start-old-mission-11474723?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | New York, U.S. | Dec 7 |
 | Shield | [Engineer I, Software Integration - New Grad](https://startup.jobs/engineer-i-software-integration-new-grad-6214-shield-4-11389990?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Diego, California, U.S. | Dec 7 |
 | Astro Mechanica | [Airframe Build Engineer (Early Career)](https://startup.jobs/airframe-build-engineer-early-career-astro-mechanica-10971162?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Francisco, California, U.S. | Dec 4 |
-| Genius AI | [Customer Support Expert - New Grad](https://startup.jobs/customer-support-expert-new-grad-genius-ai-11246606?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Remote (U.S.) | Dec 3 |
 
 ## United Kingdom
 

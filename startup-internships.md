@@ -1,22 +1,22 @@
 # Startup internships
 
-Internships, co-ops and working student jobs at startups. 1,681 open jobs from the last 30 days, updated January 01, 2027.
+Internships, co-ops and working student jobs at startups. 1,635 open jobs from the last 30 days, updated January 02, 2027.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/internships?utm_source=github&utm_medium=list&utm_campaign=startup-internships)
 
-- [United States](#united-states) (685)
-- [Germany](#germany) (276)
-- [France](#france) (110)
-- [Canada](#canada) (58)
-- [India](#india) (54)
-- [Singapore](#singapore) (50)
-- [Netherlands](#netherlands) (44)
-- [United Kingdom](#united-kingdom) (36)
-- [Spain](#spain) (32)
-- [Brazil](#brazil) (31)
+- [United States](#united-states) (659)
+- [Germany](#germany) (271)
+- [France](#france) (107)
+- [Canada](#canada) (55)
+- [India](#india) (53)
+- [Singapore](#singapore) (48)
+- [Netherlands](#netherlands) (43)
+- [United Kingdom](#united-kingdom) (35)
+- [Brazil](#brazil) (32)
+- [Spain](#spain) (31)
 - [Malaysia](#malaysia) (27)
 - [Indonesia](#indonesia) (23)
-- [Switzerland](#switzerland) (19)
+- [Switzerland](#switzerland) (17)
 - [China](#china) (16)
 - [Vietnam](#vietnam) (15)
 - [Philippines](#philippines) (13)
@@ -24,8 +24,7 @@ Internships, co-ops and working student jobs at startups. 1,681 open jobs from t
 - [Sweden](#sweden) (12)
 - [Belgium](#belgium) (11)
 - [Portugal](#portugal) (11)
-- [Italy](#italy) (10)
-- [Everywhere else](#everywhere-else) (136)
+- [Everywhere else](#everywhere-else) (144)
 
 ## United States
 
@@ -117,6 +116,8 @@ Internships, co-ops and working student jobs at startups. 1,681 open jobs from t
 | Proofpoint | [Corporate Communications Intern](https://startup.jobs/corporate-communications-intern-proofpoint-11463618?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Sunnyvale, California, U.S. | Dec 28 |
 | The Voleon Group | [Operations Associate Intern](https://startup.jobs/operations-associate-intern-the-voleon-group-11451401?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Berkeley, California, U.S. | Dec 28 |
 | United Therapeutics | [Co-op - Government Affairs](https://startup.jobs/co-op-government-affairs-united-therapeutics-corporat-11448382?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Maryland, U.S. | Dec 28 |
+| Gradian Thermal Solutions | [Engineering Co-op - Manufacturing](https://startup.jobs/engineering-co-op-manufacturing-51763-gradian-thermal-solutions-11281181?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Minnesota, U.S. | Dec 26 |
+| Gradian Thermal Solutions | [Engineering Co-op - Fabrication](https://startup.jobs/engineering-co-op-fabrication-51760-gradian-thermal-solutions-11281177?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Minnesota, U.S. | Dec 26 |
 | Aerosonic | [Internship - Manufacturing Engineer - Spring 2027](https://startup.jobs/internship-manufacturing-engineer-spring-2027-aerosonic-11198891?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Clearwater, Florida, U.S. | Dec 25 |
 | Aerosonic | [Internship - Quality Engineer Spring 2027](https://startup.jobs/internship-quality-engineer-spring-2027-aerosonic-11198873?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Clearwater, Florida, U.S. | Dec 25 |
 | Invenergy | [Intern, Electrical Engineering (Thermal)](https://startup.jobs/intern-electrical-engineering-thermal-invenergy-11504080?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Chicago, Illinois, U.S. | Dec 25 |
@@ -420,7 +421,6 @@ Internships, co-ops and working student jobs at startups. 1,681 open jobs from t
 | Packsize | [Mechanical Engineer Intern - Sustaining](https://startup.jobs/mechanical-engineer-intern-sustaining-yrh-packsize-llc-11050872?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Louisville, Kentucky, U.S. | Dec 15 |
 | WindBorne Systems | [Electrical Engineering Intern (Sourcing/Manufacturing)](https://startup.jobs/electrical-engineering-intern-sourcing-manufacturing-windborne-systems-11050669?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Redwood City, California, U.S. | Dec 15 |
 | Anduril Industries | [2027 Operational Support Specialist Intern](https://startup.jobs/2027-operational-support-specialist-intern-anduril-industries-company-11047302?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Massachusetts, U.S. | Dec 14 |
-| Community Impact | [Digital Intern](https://startup.jobs/digital-intern-community-impact-11047332?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Texas, U.S. | Dec 14 |
 | Amperesand | [Quality Engineering Internship Spring 2027](https://startup.jobs/quality-engineering-internship-spring-2027-amperesand-11041659?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Nevada, U.S. | Dec 14 |
 | Keyfactor, Inc. Campus Recruiting | [Software Development Intern, Analytics \& AI](https://startup.jobs/software-development-intern-analytics-ai-keyfactor-inc-campus-recruit-11482729?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (U.S.) | Dec 14 |
 | ITI Engineering | [Applied AI Intern](https://startup.jobs/applied-ai-intern-iti-engineering-11037423?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Florida, U.S. | Dec 14 |
@@ -689,33 +689,6 @@ Internships, co-ops and working student jobs at startups. 1,681 open jobs from t
 | LG Energy Solution Michigan | [Manufacturing Engineering Internship/Co-Op - Summer 2027](https://startup.jobs/manufacturing-engineering-internship-co-op-summer-2027-lg-energy-solution-michigan--8-10944459?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Michigan, U.S. | Dec 3 |
 | GoFundMe | [Software Engineer Intern, Summer 2027](https://startup.jobs/software-engineer-intern-summer-2027-gofundme-10941453?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | San Francisco, California, U.S. | Dec 3 |
 | Create Music Group | [Business and Legal Affairs Intern](https://startup.jobs/business-and-legal-affairs-intern-create-music-group-10944324?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (U.S.) | Dec 3 |
-| Starfish Space | [Satellite Systems Engineering Intern](https://startup.jobs/satellite-systems-engineering-intern-starfish-space-inc-11337969?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | U.S. | Dec 3 |
-| Starfish Space | [Mechanical Engineering Intern](https://startup.jobs/mechanical-engineering-intern-starfish-space-inc-11337968?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | U.S. | Dec 3 |
-| Starfish Space | [Guidance, Navigation and Control (GNC) Engineering Intern](https://startup.jobs/guidance-navigation-and-control-gnc-engineering-intern-starfish-space-inc-11337965?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | U.S. | Dec 3 |
-| OLI Systems | [Legal Analyst Summer Intern](https://startup.jobs/legal-analyst-summer-intern-oli-systems-11288048?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | New Jersey, U.S. | Dec 3 |
-| Matic | [Supply Chain Intern](https://startup.jobs/supply-chain-intern-maticrobots-com-10961340?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Menlo Park, California, U.S. | Dec 3 |
-| Redfin | [Volunteer Engagement and Giving Intern - Summer 2027](https://startup.jobs/volunteer-engagement-and-giving-intern-summer-2027-redfin-corporation-10959379?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Detroit, Michigan, U.S. | Dec 3 |
-| Hexcel | [Manufacturing Engineering Intern](https://startup.jobs/manufacturing-engineering-intern-hexcelwd5myworkdaycom-hexcel-10956100?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | U.S. | Dec 3 |
-| CS e-Storage (US) Inc. | [IT Intern](https://startup.jobs/it-intern-cs-e-storage-us-inc-10954467?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Texas, U.S. | Dec 3 |
-| Axcelis Technologies | [New Product Introduction (NPI) Engineering Co-op](https://startup.jobs/new-product-introduction-npi-engineering-co-op-axcelis-technologies-inc-10953876?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Massachusetts, U.S. | Dec 3 |
-| Achira | [Internship - Expression of Interest](https://startup.jobs/internship-expression-of-interest-achira-10953114?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | San Francisco, California, U.S. | Dec 3 |
-| SiMa.ai | [VLSI CAD and Design Methodologies Intern (AI2569)](https://startup.jobs/vlsi-cad-and-design-methodologies-intern-ai2569-sima-ai-10951624?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | San Jose, California, U.S. | Dec 3 |
-| Roc Nation | [Spring 2027 Intern - Artist Management (Paid)](https://startup.jobs/spring-2027-intern-artist-management-paid-roc-nation-llc-10951413?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | New York, U.S. | Dec 3 |
-| Roc Nation | [Spring 2027 Intern - Legal (Commercial Transactions)](https://startup.jobs/spring-2027-intern-legal-commercial-transactions-roc-nation-llc-10951412?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | New York, U.S. | Dec 3 |
-| First Analysis | [Investment banking intern / venture capital intern summer 2027](https://startup.jobs/investment-banking-intern-venture-capital-intern-summer-2027-first-analysis-10949696?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Chicago, Illinois, U.S. | Dec 3 |
-| QTS | [Summer 2027 Internship: QA Engineer](https://startup.jobs/summer-2027-internship-qa-engineer-le043-quality-technology-ser-10949064?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Texas, U.S. | Dec 3 |
-| QTS | [Summer 2027 Internship: Commercial Real Estate Development](https://startup.jobs/summer-2027-internship-commercial-real-estate-development-le043-quality-technology-ser-10949061?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Texas, U.S. | Dec 3 |
-| GoFundMe | [Machine Learning Engineer Intern, Summer 2027](https://startup.jobs/machine-learning-engineer-intern-summer-2027-gofundme-10941452?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | San Francisco, California, U.S. | Dec 2 |
-| Podium | [Software Engineering Intern](https://startup.jobs/software-engineering-intern-podium-10944357?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Lehi, Utah, U.S. | Dec 2 |
-| Eulerity | [Product Marketing Intern - AI \& Automation](https://startup.jobs/product-marketing-intern-ai-automation-eulerity-10940564?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | New York, U.S. | Dec 2 |
-| Blink Health | [Pharmacy Intern, Part-Time\| Onsite- Pittsburgh, Robinson Township](https://startup.jobs/pharmacy-intern-part-time-onsite-pittsburgh-robinson-township-blink-health-10941745?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Pittsburgh, Pennsylvania, U.S. | Dec 2 |
-| Emerson Collective | [Summer Intern, Finance](https://startup.jobs/summer-intern-finance-emerson-collective-11006967?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | San Francisco, California, U.S. | Dec 2 |
-| Diamond Foundry | [Engineering Intern](https://startup.jobs/engineering-intern-diamond-foundry-10945006?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | California, U.S. | Dec 2 |
-| Emerson Collective | [Summer Intern, Office of the President](https://startup.jobs/summer-intern-office-of-the-president-emerson-collective-11006970?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Palo Alto, California, U.S. | Dec 2 |
-| Emerson Collective | [Summer Intern, Philanthropy: Bookstore \& Book Access](https://startup.jobs/summer-intern-philanthropy-bookstore-book-access-emerson-collective-11006973?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Palo Alto, California, U.S. | Dec 2 |
-| apexanalytix | [Project Management Intern](https://startup.jobs/project-management-intern-apexanalytix-10935479?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | North Carolina, U.S. | Dec 2 |
-| Emerson Collective | [Summer Intern, Venture Success: Venture Operations](https://startup.jobs/summer-intern-venture-success-venture-operations-emerson-collective-11006987?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | San Francisco, California, U.S. | Dec 2 |
-| Emerson Collective | [Summer Intern, XQ Institute: Social Science Researcher](https://startup.jobs/summer-intern-xq-institute-social-science-researcher-emerson-collective-11006991?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Oakland, California, U.S. | Dec 2 |
 
 ## Germany
 
@@ -736,7 +709,6 @@ Internships, co-ops and working student jobs at startups. 1,681 open jobs from t
 | zollsoft | [Werkstudent:in Growth Marketing Dental](https://startup.jobs/werkstudentin-growth-marketing-dental-bei-zollsoft-gmbh-11463869?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (Germany) | Dec 28 |
 | YouLend | [FinTech Internship Sales (SDR) – German speaking](https://startup.jobs/fintech-internship-sales-sdr-german-speaking-m-w-d-youlend-company-11418024?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Berlin, Germany | Dec 28 |
 | YouLend | [Working Student - Financial Services](https://startup.jobs/working-student-financial-services-m-f-d-youlend-company-11417994?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Berlin, Germany | Dec 28 |
-| ABOUT YOU | [Working Student Inbound Management](https://startup.jobs/working-student-inbound-management-about-you-se-co-kg-11463607?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Hamburg, Germany | Dec 28 |
 | IONOS | [Werkstudent Domain Operations](https://startup.jobs/werkstudent-w-m-d-domain-operations-ionos-de-11400424?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Germany | Dec 28 |
 | IONOS | [Werkstudent Domain Compliance \& Policy](https://startup.jobs/werkstudent-w-m-d-domain-compliance-policy-ionos-de-11400423?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Germany | Dec 28 |
 | Zalando | [PhD Economics Internship](https://startup.jobs/phd-economics-internship-zalando-se-11451458?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Berlin, Germany | Dec 28 |
@@ -811,6 +783,7 @@ Internships, co-ops and working student jobs at startups. 1,681 open jobs from t
 | ABOUT YOU | [Werkstudent\*in – Anti-Financial Crime (AFC) \& Screening](https://startup.jobs/werkstudentin-anti-financial-crime-afc-screening-all-genders-about-you-se-co-kg-11106654?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Hamburg, Germany | Dec 21 |
 | ABOUT YOU | [Working Student – Anti-Financial Crime (AFC) \& Screening](https://startup.jobs/working-student-anti-financial-crime-afc-screening-all-genders-about-you-se-co-kg-11106658?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Hamburg, Germany | Dec 21 |
 | ABOUT YOU | [Werkstudent\*in Wholesale Buying](https://startup.jobs/werkstudentin-wholesale-buying-all-genders-about-you-se-co-kg-11106660?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Hamburg, Germany | Dec 21 |
+| ABOUT YOU | [Working Student Wholesale Buying](https://startup.jobs/working-student-wholesale-buying-all-genders-about-you-se-co-kg-11106663?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Hamburg, Germany | Dec 21 |
 | CUBOS | [Praktikant Operations Excellence](https://startup.jobs/praktikant-operations-excellence-cubos-11491454?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Munich, Germany | Dec 21 |
 | avenit | [Werkstudent:in Marketing](https://startup.jobs/werkstudentin-marketing-avenit-ag-11467656?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Germany | Dec 21 |
 | Scalable | [Internship Product Management](https://startup.jobs/internship-product-management-m-f-x-scalable-gmbh-11106236?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Berlin, Germany | Dec 21 |
@@ -989,14 +962,9 @@ Internships, co-ops and working student jobs at startups. 1,681 open jobs from t
 | Ventomaxx GmbH | [Werkstudent im Bereich Entwicklung 10-25 h / Woche](https://startup.jobs/werkstudent-m-w-d-im-bereich-entwicklung-10-25-h-woche-ventomaxx-gmbh-11399328?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Germany | Dec 3 |
 | DMRZ | [Werkstudent Sales – Healthcare SaaS](https://startup.jobs/werkstudent-m-w-d-sales-healthcare-saas-dmrz-11186625?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Germany | Dec 3 |
 | envelio | [Werkstudent Motion Design \& AI](https://startup.jobs/werkstudent-motion-design-ai-all-genders-envelio-10951501?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Germany | Dec 3 |
-| Personio | [Working Student Partnerships](https://startup.jobs/working-student-partnerships-d-f-m-personio-de-10988997?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Munich, Germany | Dec 3 |
 | Personio | [Intern Account Management](https://startup.jobs/intern-account-management-d-f-m-personio-de-11114856?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Munich, Germany | Dec 3 |
 | reev | [Customer Success Management Intern](https://startup.jobs/customer-success-management-intern-all-genders-reev-10948787?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Munich, Germany | Dec 3 |
 | revel8 | [Working Student Software Engineering - Learning Experience](https://startup.jobs/working-student-software-engineering-learning-experience-all-genders-revel8-10944750?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Munich, Germany | Dec 3 |
-| Ewigbyte GmbH | [Working Student Founder’s Associate \| Finance \& Operations](https://startup.jobs/working-student-founders-associate-finance-operations-f-m-d-ewigbyte-gmbh-11385465?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Munich, Germany | Dec 3 |
-| KoRo | [Working Student Social Media DACH](https://startup.jobs/working-student-social-media-dach-w-m-d-koro-11314051?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Berlin, Germany | Dec 3 |
-| flaschenpost | [Werkstudent im Leitstand – Logistics Operations](https://startup.jobs/werkstudent-im-leitstand-m-w-d-logistics-operations-flaschenpost-langenfeld-gmbh-11230482?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Germany | Dec 3 |
-| Bliro | [Internship - AI Operations \& Automation](https://startup.jobs/internship-ai-operations-automation-m-f-d-bliro-gmbh-10951051?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Munich, Germany | Dec 3 |
 
 ## France
 
@@ -1109,9 +1077,6 @@ Internships, co-ops and working student jobs at startups. 1,681 open jobs from t
 | Meteoria | [Customer Success Ops - Stage ou Alternance](https://startup.jobs/customer-success-ops-h-f-stage-ou-alternance-meteoria-11417312?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Paris, France | Dec 3 |
 | Meteoria | [Partenariats \& Growth - Stage ou Alternance](https://startup.jobs/partenariats-growth-h-f-stage-ou-alternance-meteoria-11417352?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | France | Dec 3 |
 | HyLight | [Business Development - Internship](https://startup.jobs/business-development-internship-hylight-11430606?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Paris, France | Dec 3 |
-| BE WTR | [Chief of Staff - Intern](https://startup.jobs/chief-of-staff-intern-be-wtr-11347327?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Paris, France | Dec 3 |
-| Vocca | [Care Operations Strategist - End-of-studies internship (€1.8K/month)](https://startup.jobs/care-operations-strategist-end-of-studies-internship-18k-month-vocca-10955934?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Paris, France | Dec 3 |
-| HyLight | [Airworthiness Engineer - Internship (Stage de fin d'études)](https://startup.jobs/airworthiness-engineer-internship-stage-de-fin-detudes-hylight-11430600?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Paris, France | Dec 2 |
 
 ## Canada
 
@@ -1142,7 +1107,6 @@ Internships, co-ops and working student jobs at startups. 1,681 open jobs from t
 | FeverUp | [Candlelight Production Intern - Vancouver](https://startup.jobs/candlelight-production-intern-vancouver-feverup-11082689?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Vancouver, Canada | Dec 17 |
 | FeverUp | [Candlelight Intern - Vancouver](https://startup.jobs/candlelight-intern-vancouver-feverup-11082688?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Vancouver, Canada | Dec 17 |
 | Cyclic Materials | [Operations Intern - Metallurgy Hub500](https://startup.jobs/operations-intern-metallurgy-hub500-cyclic-materials-inc-11078260?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Canada | Dec 17 |
-| Chemelex | [Engineering Intern](https://startup.jobs/engineering-intern-chemelex-11078935?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Canada | Dec 17 |
 | Fours | [Social Media Marketing Intern](https://startup.jobs/social-media-marketing-intern-fours-11389834?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Vancouver, Canada | Dec 17 |
 | Galvion | [Electrical Engineering Intern](https://startup.jobs/electrical-engineering-intern-galvion-ltd-11084106?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Montreal, Canada | Dec 17 |
 | TechInsights | [Junior Data Analyst Co-op (Winter 2027)](https://startup.jobs/junior-data-analyst-co-op-winter-2027-techinsights-11083672?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Ottawa, Canada | Dec 17 |
@@ -1173,8 +1137,6 @@ Internships, co-ops and working student jobs at startups. 1,681 open jobs from t
 | Semiconductor\_ (Malaysia)\_ Sdn Bhd Taiwan Branch | [Financial/Market Analyst Intern](https://startup.jobs/financial-market-analyst-intern-semiconductor-malaysia-sdn-b-10979156?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Canada | Dec 7 |
 | Cboe | [Data Analyst Intern, Equities Execution Consulting – Winter 2027 (Co-op/Internship), Toronto](https://startup.jobs/data-analyst-intern-equities-execution-consulting-winter-2027-co-op-internship-toronto-cboe-10975502?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Toronto, Canada | Dec 7 |
 | 4AG Robotics | [Robotics Software Co-op Student (Winter 2027)](https://startup.jobs/robotics-software-co-op-student-winter-2027-4ag-robotics-inc-10954973?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Canada | Dec 3 |
-| Blue Robotics | [Electronics Design Co-op (Summer 2027)](https://startup.jobs/electronics-design-co-op-summer-2027-blue-robotics-10943950?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Canada | Dec 2 |
-| Blue Robotics | [Mechanical Design Co-op (Summer 2027)](https://startup.jobs/mechanical-design-co-op-summer-2027-blue-robotics-10943951?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Canada | Dec 2 |
 
 ## India
 
@@ -1190,7 +1152,6 @@ Internships, co-ops and working student jobs at startups. 1,681 open jobs from t
 | Binance | [Binance Accelerator Program - VIP \& Institutional Sales Intern](https://startup.jobs/binance-accelerator-program-vip-institutional-sales-intern-binance-company-11515689?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (India) | Dec 30 |
 | OakNorth | [Intern - Internal Audit](https://startup.jobs/intern-internal-audit-oaknorth-co-uk-11515374?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Gurugram, India | Dec 30 |
 | Open Systems International, Inc. | [Intern- Chemical Engineering](https://startup.jobs/intern-chemical-engineering-open-systems-international-i-11511817?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Pune, India | Dec 30 |
-| ixigo | [Product Analyst - Intern](https://startup.jobs/product-analyst-intern-ixigo-11455652?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Gurugram, India | Dec 28 |
 | Sarvam | [Customer Experience Intern](https://startup.jobs/customer-experience-intern-sarvam-11460601?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Bengaluru, India | Dec 28 |
 | Quantiphi | [Intern - People Insights](https://startup.jobs/intern-people-insights-quantiphi-inc-11455546?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Mumbai, India | Dec 28 |
 | Weekday | [Talent Operations Associate (Intern)](https://startup.jobs/talent-operations-associate-intern-weekday-11273813?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (India) | Dec 26 |
@@ -1287,8 +1248,6 @@ Internships, co-ops and working student jobs at startups. 1,681 open jobs from t
 | Rapsodo | [Technology and Strategy Intern](https://startup.jobs/technology-and-strategy-intern-rapsodo-10956233?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Singapore | Dec 4 |
 | Fuku | [Data Engineer Intern](https://startup.jobs/data-engineer-intern-fuku-10954377?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Singapore | Dec 4 |
 | Reolink | [Digital Media Analyst Internship (Tech E-commerce)](https://startup.jobs/digital-media-analyst-internship-tech-e-commerce-reolink-10949770?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Singapore | Dec 3 |
-| moomoo | [Assistant Relationship Manager Intern](https://startup.jobs/assistant-relationship-manager-intern-moomoo-10951721?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Singapore | Dec 3 |
-| PRISM+ | [Events Operations Intern](https://startup.jobs/events-operations-intern-prism-10944783?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Singapore | Dec 3 |
 
 ## Netherlands
 
@@ -1337,7 +1296,6 @@ Internships, co-ops and working student jobs at startups. 1,681 open jobs from t
 | KnowBe4 | [Demand Generation Intern (Fluent in French) (Located in the Netherlands)](https://startup.jobs/demand-generation-intern-fluent-in-french-located-in-the-netherlands-knowbe4-2-10959097?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Netherlands | Dec 3 |
 | KnowBe4 | [Sales Development Representative Intern(Fluent in Polish or Romanian) (Located in the Netherlands)](https://startup.jobs/sales-development-representative-internfluent-in-polish-or-romanian-located-in-the-netherlands-knowbe4-2-10946426?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Netherlands | Dec 3 |
 | Xsens | [Internship - Marketing Communication](https://startup.jobs/internship-marketing-communication-xsens-10948463?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Netherlands | Dec 3 |
-| Goliath | [Human Resources \& Talent Acquisition Internship](https://startup.jobs/human-resources-talent-acquisition-internship-goliath-10961301?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Netherlands | Dec 3 |
 
 ## United Kingdom
 
@@ -1378,7 +1336,43 @@ Internships, co-ops and working student jobs at startups. 1,681 open jobs from t
 | Teza Technologies | [Teza 2027 "Quantitative Research" Internship](https://startup.jobs/teza-2027-quantitative-research-internship-teza-technologies-10969620?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | London, United Kingdom | Dec 4 |
 | Entrust | [Applied Science Intern - London, UK](https://startup.jobs/applied-science-intern-london-uk-entrust-10960446?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | London, United Kingdom | Dec 4 |
 | KnowBe4 | [Sales Development Representative Intern (Located in London)](https://startup.jobs/sales-development-representative-intern-located-in-london-knowbe4-2-10946429?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | London, United Kingdom | Dec 3 |
-| Aptura | [AI Operations Intern](https://startup.jobs/ai-operations-intern-aptura-10959812?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | London, United Kingdom | Dec 3 |
+
+## Brazil
+
+| Company | Job | Location | Posted |
+| --- | --- | --- | --- |
+| Porto | [Estagiário de Design Gráfico](https://startup.jobs/estagiario-de-design-grafico-porto-11515774?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 30 |
+| Connected | [Estagiário(a) - Strategic Sourcing](https://startup.jobs/estagiarioa-strategic-sourcing-connected-company-11515233?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 30 |
+| Braze | [Integrated Marketing \& Campaigns Intern, LATAM](https://startup.jobs/integrated-marketing-campaigns-intern-latam-braze-11513110?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | São Paulo, Brazil | Dec 29 |
+| Braze | [Marketing Data \& Analytics Intern, LATAM](https://startup.jobs/marketing-data-analytics-intern-latam-braze-11513111?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | São Paulo, Brazil | Dec 29 |
+| Braze | [Field Marketing \& Events Intern, LATAM](https://startup.jobs/field-marketing-events-intern-latam-braze-11513109?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | São Paulo, Brazil | Dec 29 |
+| Aliare | [Estágio Suporte ERP - Santo Ângelo](https://startup.jobs/estagio-suporte-erp-santo-angelo-aliare-11497703?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 29 |
+| Aliare | [Estágio Suporte - ERP](https://startup.jobs/estagio-suporte-erp-aliare-11497702?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 29 |
+| The Catalyst Group | [Intern - Fund Administration (Treasury Services)](https://startup.jobs/intern-fund-administration-treasury-services-the-catalyst-group-11510806?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 29 |
+| Gertec Brasil | [Estagiário de Segurança da Informação](https://startup.jobs/estagiario-de-seguranca-da-informacao-gertec-brasil-11472955?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 28 |
+| Inter | [INTERN \| INTER SHOP GLOBAL](https://startup.jobs/intern-inter-shop-global-pagina-de-carreira-externa-11173204?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 24 |
+| Asksuite | [Estágio em Pré-vendas - EMEA (Inglês)](https://startup.jobs/estagio-em-pre-vendas-emea-ingles-venha-fazer-parte-deste-time-11107506?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 21 |
+| Criteo | [Account Strategy Intern](https://startup.jobs/account-strategy-intern-criteo-com-11080310?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | São Paulo, Brazil | Dec 18 |
+| Ambar Tech | [Estágio Pessoas \& Cultura](https://startup.jobs/estagio-pessoas-cultura-ambar-tech-11266001?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | São Paulo, Brazil | Dec 17 |
+| Porto | [Estágio - Porto Saúde](https://startup.jobs/estagio-porto-saude-porto-11268995?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | São Paulo, Brazil | Dec 17 |
+| Binance | [Events \& Community Intern(Brazil)](https://startup.jobs/events-community-internbrazil-binance-company-11151652?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (Brazil) | Dec 16 |
+| Tractian Technologies Inc. | [Product Design Intern](https://startup.jobs/product-design-intern-tractian-technologies-inc-11049832?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (Brazil) | Dec 15 |
+| Tractian Technologies Inc. | [Firmware Intern](https://startup.jobs/firmware-intern-tractian-technologies-inc-11049833?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 15 |
+| Braze | [People Relations Intern](https://startup.jobs/people-relations-intern-braze-11048975?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | São Paulo, Brazil | Dec 15 |
+| team.blue Global | [Beca de Marketing/ Marketing Intern- Digital Marketing](https://startup.jobs/beca-de-marketing-marketing-intern-digital-marketing-teamblue-global-11054563?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 14 |
+| ATOMS | [Product Development Intern - Hardware Documentation](https://startup.jobs/product-development-intern-hardware-documentation-atoms-11031438?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 11 |
+| Pronto | [Product Development Intern - Hardware Documentation](https://startup.jobs/product-development-intern-hardware-documentation-pronto-2-11154812?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 11 |
+| ATOMS | [Robotics \& Autonomous Systems Intern - AHS Operations \& Diagnostics](https://startup.jobs/robotics-autonomous-systems-intern-ahs-operations-diagnostics-atoms-11031450?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 11 |
+| Pronto | [Robotics \& Autonomous Systems Intern - AHS Operations \& Diagnostics](https://startup.jobs/robotics-autonomous-systems-intern-ahs-operations-diagnostics-pronto-2-11154834?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 11 |
+| ATOMS | [Industrial Engineering Intern - Operations \& Process Excellence](https://startup.jobs/industrial-engineering-intern-operations-process-excellence-atoms-11031427?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 11 |
+| Pronto | [Industrial Engineering Intern - Operations \& Process Excellence](https://startup.jobs/industrial-engineering-intern-operations-process-excellence-pronto-2-11154789?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 11 |
+| Inter | [INTERN \| WHOLESALE COMMERCIAL STRATEGY MG](https://startup.jobs/intern-wholesale-commercial-strategy-mg-pagina-de-carreira-externa-11032559?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 11 |
+| Eletromidia | [Estágio em DHO (Gente \& Gestão)](https://startup.jobs/estagio-em-dho-gente-gestao-eletromidia-11268636?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | São Paulo, Brazil | Dec 8 |
+| ZIM | [Legal Intern](https://startup.jobs/legal-intern-zim-10974370?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 7 |
+| Afya | [Estagiário(a) \| Afya Faculdade de Ciências Médicas Jaboatão](https://startup.jobs/estagiarioa-afya-faculdade-de-ciencias-medicas-jaboatao-afya-11292712?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 7 |
+| SECURE IC - France | [Intern: Application Engineering - CAE Structural Simulation](https://startup.jobs/intern-application-engineering-cae-structural-simulation-secure-ic-france-10979898?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 7 |
+| Gertec Brasil | [Estágio em Engenharia Mecânica](https://startup.jobs/estagio-em-engenharia-mecanica-gertec-brasil-11421692?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | São Paulo, Brazil | Dec 4 |
+| Instituto de Pesquisas Eldorado | [Estágio em Testes de Software.](https://startup.jobs/estagio-em-testes-de-software-instituto-de-pesquisas-eldor-11267149?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 4 |
 
 ## Spain
 
@@ -1415,43 +1409,6 @@ Internships, co-ops and working student jobs at startups. 1,681 open jobs from t
 | FocusEconomics | [Sales Development Intern](https://startup.jobs/sales-development-intern-focuseconomics-10962116?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Barcelona, Spain | Dec 4 |
 | Thunes | [Pricing Intern](https://startup.jobs/pricing-intern-thunes-10961953?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Barcelona, Spain | Dec 4 |
 | FeverUp | [M\&A Integration Intern](https://startup.jobs/ma-integration-intern-feverup-10955160?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Madrid, Spain | Dec 3 |
-| Aristocrat | [GameOps Intern (3-Month Internship)](https://startup.jobs/gameops-intern-3-month-internship-aristocrat-technologies-indi-10952531?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Barcelona, Spain | Dec 3 |
-
-## Brazil
-
-| Company | Job | Location | Posted |
-| --- | --- | --- | --- |
-| Porto | [Estagiário de Design Gráfico](https://startup.jobs/estagiario-de-design-grafico-porto-11515774?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 30 |
-| Connected | [Estagiário(a) - Strategic Sourcing](https://startup.jobs/estagiarioa-strategic-sourcing-connected-company-11515233?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 30 |
-| Braze | [Integrated Marketing \& Campaigns Intern, LATAM](https://startup.jobs/integrated-marketing-campaigns-intern-latam-braze-11513110?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | São Paulo, Brazil | Dec 29 |
-| Braze | [Marketing Data \& Analytics Intern, LATAM](https://startup.jobs/marketing-data-analytics-intern-latam-braze-11513111?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | São Paulo, Brazil | Dec 29 |
-| Braze | [Field Marketing \& Events Intern, LATAM](https://startup.jobs/field-marketing-events-intern-latam-braze-11513109?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | São Paulo, Brazil | Dec 29 |
-| The Catalyst Group | [Intern - Fund Administration (Treasury Services)](https://startup.jobs/intern-fund-administration-treasury-services-the-catalyst-group-11510806?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 29 |
-| Gertec Brasil | [Estagiário de Segurança da Informação](https://startup.jobs/estagiario-de-seguranca-da-informacao-gertec-brasil-11472955?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 28 |
-| Inter | [INTERN \| INTER SHOP GLOBAL](https://startup.jobs/intern-inter-shop-global-pagina-de-carreira-externa-11173204?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 24 |
-| Asksuite | [Estágio em Pré-vendas - EMEA (Inglês)](https://startup.jobs/estagio-em-pre-vendas-emea-ingles-venha-fazer-parte-deste-time-11107506?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 21 |
-| Criteo | [Account Strategy Intern](https://startup.jobs/account-strategy-intern-criteo-com-11080310?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | São Paulo, Brazil | Dec 18 |
-| Ambar Tech | [Estágio Pessoas \& Cultura](https://startup.jobs/estagio-pessoas-cultura-ambar-tech-11266001?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | São Paulo, Brazil | Dec 17 |
-| Porto | [Estágio - Porto Saúde](https://startup.jobs/estagio-porto-saude-porto-11268995?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | São Paulo, Brazil | Dec 17 |
-| Binance | [Events \& Community Intern(Brazil)](https://startup.jobs/events-community-internbrazil-binance-company-11151652?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (Brazil) | Dec 16 |
-| Tractian Technologies Inc. | [Product Design Intern](https://startup.jobs/product-design-intern-tractian-technologies-inc-11049832?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (Brazil) | Dec 15 |
-| Tractian Technologies Inc. | [Firmware Intern](https://startup.jobs/firmware-intern-tractian-technologies-inc-11049833?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 15 |
-| Braze | [People Relations Intern](https://startup.jobs/people-relations-intern-braze-11048975?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | São Paulo, Brazil | Dec 15 |
-| team.blue Global | [Beca de Marketing/ Marketing Intern- Digital Marketing](https://startup.jobs/beca-de-marketing-marketing-intern-digital-marketing-teamblue-global-11054563?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 14 |
-| ATOMS | [Product Development Intern - Hardware Documentation](https://startup.jobs/product-development-intern-hardware-documentation-atoms-11031438?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 11 |
-| Pronto | [Product Development Intern - Hardware Documentation](https://startup.jobs/product-development-intern-hardware-documentation-pronto-2-11154812?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 11 |
-| ATOMS | [Robotics \& Autonomous Systems Intern - AHS Operations \& Diagnostics](https://startup.jobs/robotics-autonomous-systems-intern-ahs-operations-diagnostics-atoms-11031450?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 11 |
-| Pronto | [Robotics \& Autonomous Systems Intern - AHS Operations \& Diagnostics](https://startup.jobs/robotics-autonomous-systems-intern-ahs-operations-diagnostics-pronto-2-11154834?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 11 |
-| ATOMS | [Industrial Engineering Intern - Operations \& Process Excellence](https://startup.jobs/industrial-engineering-intern-operations-process-excellence-atoms-11031427?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 11 |
-| Pronto | [Industrial Engineering Intern - Operations \& Process Excellence](https://startup.jobs/industrial-engineering-intern-operations-process-excellence-pronto-2-11154789?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 11 |
-| Inter | [INTERN \| WHOLESALE COMMERCIAL STRATEGY MG](https://startup.jobs/intern-wholesale-commercial-strategy-mg-pagina-de-carreira-externa-11032559?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 11 |
-| Eletromidia | [Estágio em DHO (Gente \& Gestão)](https://startup.jobs/estagio-em-dho-gente-gestao-eletromidia-11268636?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | São Paulo, Brazil | Dec 8 |
-| ZIM | [Legal Intern](https://startup.jobs/legal-intern-zim-10974370?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 7 |
-| Afya | [Estagiário(a) \| Afya Faculdade de Ciências Médicas Jaboatão](https://startup.jobs/estagiarioa-afya-faculdade-de-ciencias-medicas-jaboatao-afya-11292712?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 7 |
-| SECURE IC - France | [Intern: Application Engineering - CAE Structural Simulation](https://startup.jobs/intern-application-engineering-cae-structural-simulation-secure-ic-france-10979898?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 7 |
-| Gertec Brasil | [Estágio em Engenharia Mecânica](https://startup.jobs/estagio-em-engenharia-mecanica-gertec-brasil-11421692?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | São Paulo, Brazil | Dec 4 |
-| Instituto de Pesquisas Eldorado | [Estágio em Testes de Software.](https://startup.jobs/estagio-em-testes-de-software-instituto-de-pesquisas-eldor-11267149?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 4 |
-| Asksuite | [Estágio em Pré-Vendas/SDR LATAM (Espanhol)](https://startup.jobs/estagio-em-pre-vendas-sdr-latam-espanhol-venha-fazer-parte-deste-time-11005146?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Brazil | Dec 2 |
 
 ## Malaysia
 
@@ -1534,8 +1491,6 @@ Internships, co-ops and working student jobs at startups. 1,681 open jobs from t
 | HolidayCheck Group | [Praktikum - UX Research \& Analytics](https://startup.jobs/praktikum-ux-research-analytics-all-genders-holidaycheck-group-ag-11015160?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Switzerland | Dec 7 |
 | Flyability | [Methods Engineer Intern](https://startup.jobs/methods-engineer-intern-flyability-10983158?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Switzerland | Dec 7 |
 | Full Stack Supply Co | [Seasonal Customer Experience \& E-commerce Operations Intern (Winter Season)](https://startup.jobs/seasonal-customer-experience-e-commerce-operations-intern-winter-season-full-stack-supply-co-10958611?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Switzerland | Dec 4 |
-| Cognita | [Praktikant/in](https://startup.jobs/praktikant-in-cognitapeople-10947658?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Switzerland | Dec 3 |
-| StepStone Group | [2027 Product Management and Investor Relations Intern](https://startup.jobs/2027-product-management-and-investor-relations-intern-stepstone-group-2-10939917?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Switzerland | Dec 2 |
 
 ## China
 
@@ -1662,26 +1617,12 @@ Internships, co-ops and working student jobs at startups. 1,681 open jobs from t
 | Solen Software Group | [Finance Internship](https://startup.jobs/finance-internship-solen-software-group-11002908?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (Lisbon, Portugal) | Dec 9 |
 | Unit4 | [People Experience Advisor Intern](https://startup.jobs/people-experience-advisor-intern-unit4-10962046?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Lisbon, Portugal | Dec 4 |
 
-## Italy
-
-| Company | Job | Location | Posted |
-| --- | --- | --- | --- |
-| Takeaway.com Central Core B.V. | [Sales Support Intern](https://startup.jobs/sales-support-intern-takeawaycom-central-core-bv-11517586?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Milan, Italy | Dec 31 |
-| Qonto | [Events Intern (Italy)](https://startup.jobs/events-intern-italy-qonto-com-11503438?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Milan, Italy | Dec 29 |
-| Kings League | [Internship - Partnership activation - Kings League Italy](https://startup.jobs/internship-partnership-activation-kings-league-italy-kings-league-11460577?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Milan, Italy | Dec 28 |
-| Trabajos en Eatable Adventures | [Innovation \& Entrepreneurship Intern (Verona)](https://startup.jobs/innovation-entrepreneurship-intern-verona-trabajos-en-eatable-adventur-11186628?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Italy | Dec 21 |
-| Heritage Holdings | [Portfolio Internship](https://startup.jobs/portfolio-internship-heritage-holdings-11066175?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Milan, Italy | Dec 16 |
-| Doctolib | [Sales Enablement Intern - Milan](https://startup.jobs/sales-enablement-intern-x-f-m-milan-doctolib-com-11056318?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Milan, Italy | Dec 15 |
-| Dedalus | [Group Treasury Operations Intern](https://startup.jobs/group-treasury-operations-intern-dedalus-italia-spa-11048867?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Milan, Italy | Dec 15 |
-| Marex | [Financial Products Sales Support Intern](https://startup.jobs/financial-products-sales-support-intern-marex-11037169?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Milan, Italy | Dec 14 |
-| Scalapay | [Merchant Onboarding Intern (6-month Internship)](https://startup.jobs/merchant-onboarding-intern-6-month-internship-scalapay-company-11380696?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Milan, Italy | Dec 11 |
-| Doctolib | [Operations Intern](https://startup.jobs/operations-intern-x-f-m-doctolib-com-10953940?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Milan, Italy | Dec 3 |
-
 ## Everywhere else
 
 | Company | Job | Location | Posted |
 | --- | --- | --- | --- |
 | Epicor | [Finance Operations Intern](https://startup.jobs/finance-operations-intern-epic-epicor-software-11518320?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Mexico | Dec 31 |
+| Takeaway.com Central Core B.V. | [Sales Support Intern](https://startup.jobs/sales-support-intern-takeawaycom-central-core-bv-11517586?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Milan, Italy | Dec 31 |
 | XTB | [Accounting Intern](https://startup.jobs/accounting-intern-xtb-com-11511339?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Chile | Dec 30 |
 | XTB | [Marketing Internship](https://startup.jobs/marketing-internship-xtb-com-11511340?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Chile | Dec 30 |
 | Murex | [Integrations Internship](https://startup.jobs/integrations-internship-mvnm-murex-vietnam-company-l-11516369?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Chile | Dec 30 |
@@ -1689,6 +1630,7 @@ Internships, co-ops and working student jobs at startups. 1,681 open jobs from t
 | Glydways | [Autonomy Software Engineering Intern](https://startup.jobs/autonomy-software-engineering-intern-glydways-11513221?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote | Dec 29 |
 | Oterra | [Supply Chain Intern](https://startup.jobs/supply-chain-intern-oterra-11512669?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Peru | Dec 29 |
 | Ondemand Education Company | [Talent Acquisition Intern](https://startup.jobs/talent-acquisition-intern-ondemand-education-company-l-11491178?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Thailand | Dec 29 |
+| Qonto | [Events Intern (Italy)](https://startup.jobs/events-intern-italy-qonto-com-11503438?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Milan, Italy | Dec 29 |
 | Signify | [Europe Marketing Communications internship](https://startup.jobs/europe-marketing-communications-internship-0080-signify-cls-11496773?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Warsaw, Poland | Dec 29 |
 | TS Imagine | [Financial Technology Intern](https://startup.jobs/financial-technology-intern-ts-imagine-11449053?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Hong Kong | Dec 28 |
 | Trade Republic | [Graphic Design Intern](https://startup.jobs/graphic-design-intern-trade-republic-2-11490620?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Headquarter | Dec 28 |
@@ -1697,6 +1639,7 @@ Internships, co-ops and working student jobs at startups. 1,681 open jobs from t
 | Flowmingo | [Growth Product Intern/Fresher](https://startup.jobs/growth-product-intern-fresher-flowmingo-ai-11431829?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote ( (Global)) | Dec 28 |
 | Wisesight | [Internship - Social Data Management](https://startup.jobs/internship-social-data-management-wisesight-11405382?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Bangkok, Thailand | Dec 28 |
 | Suvoda | [Customer Care Internship - 04AM - Noon Shift - Remote](https://startup.jobs/customer-care-internship-04am-noon-shift-remote-suvoda-11472583?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (Romania) | Dec 28 |
+| Kings League | [Internship - Partnership activation - Kings League Italy](https://startup.jobs/internship-partnership-activation-kings-league-italy-kings-league-11460577?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Milan, Italy | Dec 28 |
 | South China Morning Post | [SCMP Summer Internship Programme 2027](https://startup.jobs/scmp-summer-internship-programme-2027-south-china-morning-post-11400410?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Hong Kong | Dec 28 |
 | Clustox | [IT Sales Intern (US-Timings)](https://startup.jobs/it-sales-intern-us-timings-clustox-11299464?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Pakistan | Dec 26 |
 | Clustox | [CMIT Internship](https://startup.jobs/cmit-internship-clustox-11299459?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Pakistan | Dec 26 |
@@ -1728,6 +1671,7 @@ Internships, co-ops and working student jobs at startups. 1,681 open jobs from t
 | ICEYE | [Intern - AIT Engineering](https://startup.jobs/intern-ait-engineering-iceye-11111998?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Athens, Greece | Dec 22 |
 | NewMind AI | [Early Career Program 2027: Engineering and Research Interns](https://startup.jobs/early-career-program-2027-engineering-and-research-interns-newmind-ai-11111805?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Turkey | Dec 22 |
 | Unanet | [Solutions Engineer Intern](https://startup.jobs/solutions-engineer-intern-unanet-11105256?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote | Dec 21 |
+| Trabajos en Eatable Adventures | [Innovation \& Entrepreneurship Intern (Verona)](https://startup.jobs/innovation-entrepreneurship-intern-verona-trabajos-en-eatable-adventur-11186628?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Italy | Dec 21 |
 | Vamo | [Werkstudent \| Accounting](https://startup.jobs/werkstudent-m-w-d-accounting-vamo-11100355?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote | Dec 21 |
 | Hellmann | [AF Export Intern](https://startup.jobs/af-export-intern-hellmann-11500428?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Peru | Dec 21 |
 | Oviva | [Working student Content Operations with German](https://startup.jobs/working-student-content-operations-with-german-oviva-11337512?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (Poland) | Dec 21 |
@@ -1760,6 +1704,7 @@ Internships, co-ops and working student jobs at startups. 1,681 open jobs from t
 | The Exploration Company | [Internship- Mission Analysis and Adaptation of Space Vehicles for Cryogenic In-Space Refueling \[In-Orbit Cryo Systems\]](https://startup.jobs/internship-mission-analysis-and-adaptation-of-space-vehicles-for-cryogenic-in-space-refueling-in-orbit-cryo-systems-the-exploration-company-11074027?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Luxembourg | Dec 17 |
 | Arista Networks | [HR Internship](https://startup.jobs/hr-internship-arista-networks-11075337?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (Poland) | Dec 16 |
 | Wolt | [Software Engineering Summer Internship 2027 (Helsinki)](https://startup.jobs/software-engineering-summer-internship-2027-helsinki-wolt-english-11066441?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Helsinki, Finland | Dec 16 |
+| Heritage Holdings | [Portfolio Internship](https://startup.jobs/portfolio-internship-heritage-holdings-11066175?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Milan, Italy | Dec 16 |
 | Studely | [Chargé(e) de Mobilité - Abidjan (Stage)](https://startup.jobs/chargee-de-mobilite-abidjan-stage-h-f-studely-11344699?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Côte d'Ivoire | Dec 16 |
 | Advantech Co., Ltd. | [【MKT Intern】WEDA 軟體生態系行銷實習生（2027 年度專案支援）](https://startup.jobs/mkt-internweda-%E8%BB%9F%E9%AB%94%E7%94%9F%E6%85%8B%E7%B3%BB%E8%A1%8C%E9%8A%B7%E5%AF%A6%E7%BF%92%E7%94%9F2027-%E5%B9%B4%E5%BA%A6%E5%B0%88%E6%A1%88%E6%94%AF%E6%8F%B4-advantech-co-ltd-11257313?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Taiwan | Dec 16 |
 | Epicor | [Quote to Cash Fulfillment Intern](https://startup.jobs/quote-to-cash-fulfillment-intern-epic-epicor-software-11069810?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Mexico | Dec 16 |
@@ -1772,16 +1717,20 @@ Internships, co-ops and working student jobs at startups. 1,681 open jobs from t
 | ZURU | [Expression of Interest - ZURU Internships 2027/2028](https://startup.jobs/expression-of-interest-zuru-internships-2027-2028-zuru-com-11063808?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | New Zealand | Dec 15 |
 | Toku | [FinOps Intern](https://startup.jobs/finops-intern-trytoku-com-11059275?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Chile | Dec 15 |
 | Bizagi | [Sena / Intern (HR)](https://startup.jobs/sena-intern-hr-bizagi-latam-sas-11058524?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Colombia | Dec 15 |
+| Doctolib | [Sales Enablement Intern - Milan](https://startup.jobs/sales-enablement-intern-x-f-m-milan-doctolib-com-11056318?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Milan, Italy | Dec 15 |
 | Nagwa | [Administrative Assistant Intern](https://startup.jobs/administrative-assistant-intern-nagwa-11054800?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Egypt | Dec 15 |
 | Skydio | [Image Quality Intern](https://startup.jobs/image-quality-intern-skydio-com-11053707?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Finland | Dec 15 |
+| Dedalus | [Group Treasury Operations Intern](https://startup.jobs/group-treasury-operations-intern-dedalus-italia-spa-11048867?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Milan, Italy | Dec 15 |
 | Viamericas | [Compliance Transaction Intern (Cuota SENA)](https://startup.jobs/compliance-transaction-intern-cuota-sena-viamericas-corporation-11040692?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Colombia | Dec 14 |
 | Match Group | [Social Media Marketing Intern - EMEA](https://startup.jobs/social-media-marketing-intern-emea-match-group-11044761?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Dublin, Ireland | Dec 14 |
+| Marex | [Financial Products Sales Support Intern](https://startup.jobs/financial-products-sales-support-intern-marex-11037169?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Milan, Italy | Dec 14 |
 | Universe | [Digital Marketing Internship](https://startup.jobs/digital-marketing-internship-uni-tech-11338416?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote (Warsaw, Poland) | Dec 14 |
 | Skydio | [Computational Photography Intern](https://startup.jobs/computational-photography-intern-skydio-com-11040755?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Finland | Dec 14 |
 | Snowflake | [Applied AI Intern - Warsaw 2027](https://startup.jobs/applied-ai-intern-warsaw-2027-snowflake-com-11037621?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Warsaw, Poland | Dec 14 |
 | Plurilock | [Cyber R\&D Intern — AI Attack Emulation \& Deception](https://startup.jobs/cyber-rd-intern-ai-attack-emulation-deception-plurilock-11037421?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote | Dec 14 |
 | Game District | [Product Intern](https://startup.jobs/product-intern-game-district-11037114?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Pakistan | Dec 14 |
 | SOUM | [Risk \& Compliance Intern](https://startup.jobs/risk-compliance-intern-soum-sa-11179449?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Saudi Arabia | Dec 13 |
+| Scalapay | [Merchant Onboarding Intern (6-month Internship)](https://startup.jobs/merchant-onboarding-intern-6-month-internship-scalapay-company-11380696?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Milan, Italy | Dec 11 |
 | Appier | [IT Specialist Intern, Seoul](https://startup.jobs/it-specialist-intern-seoul-appier-11023619?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | South Korea | Dec 11 |
 | Think Academy US | [Recruiting Intern](https://startup.jobs/recruiting-intern-think-academy-us-11026290?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote | Dec 11 |
 | Dropbox | [Global Collections Analyst Intern (Summer 2027)](https://startup.jobs/global-collections-analyst-intern-summer-2027-dropbox-11017778?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote ( - Ireland) | Dec 10 |
@@ -1809,7 +1758,6 @@ Internships, co-ops and working student jobs at startups. 1,681 open jobs from t
 | Quro Medical | [Sales Consultant (Internship)](https://startup.jobs/sales-consultant-internship-quro-medical-11343464?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | South Africa | Dec 7 |
 | Angel City VA | [Accounting Intern / Executive Assistant - Active Students Only](https://startup.jobs/accounting-intern-executive-assistant-active-students-only-angel-city-va-10975505?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote | Dec 7 |
 | Syarah | [Human Resources Cooperative Training Intern (COOP)](https://startup.jobs/human-resources-cooperative-training-intern-coop-syarah-10972915?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Saudi Arabia | Dec 6 |
-| Golden Hippo | [Legal Intern, Contracts - Spring 2027](https://startup.jobs/legal-intern-contracts-spring-2027-golden-hippo-10972564?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Remote | Dec 5 |
 | Current | [Intern (Practicante de Planeación)](https://startup.jobs/intern-practicante-de-planeacion-current-lighting-employee-co-10963280?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Mexico | Dec 4 |
 | Trade Republic | [Talent Retention Intern](https://startup.jobs/talent-retention-intern-trade-republic-2-10969190?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Headquarter | Dec 4 |
 | Partao | [Internship: Founders Associate - Procurement](https://startup.jobs/internship-founders-associate-procurement-partao-10965249?utm_source=github&utm_medium=list&utm_campaign=startup-internships) | Luxembourg | Dec 4 |
