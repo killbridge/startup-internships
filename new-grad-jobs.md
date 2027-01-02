@@ -1,10 +1,10 @@
 # New grad jobs at startups
 
-Startup jobs for people who just graduated or are about to. 101 open jobs from the last 30 days, updated January 02, 2027.
+Startup jobs for people who just graduated or are about to. 100 open jobs from the last 30 days, updated January 02, 2027.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs)
 
-- [United States](#united-states) (49)
+- [United States](#united-states) (48)
 - [United Kingdom](#united-kingdom) (18)
 - [Everywhere else](#everywhere-else) (34)
 
@@ -54,7 +54,6 @@ Startup jobs for people who just graduated or are about to. 101 open jobs from t
 | Netic | [Software Engineer, Product (New Grad)](https://startup.jobs/software-engineer-product-new-grad-netic-11023239?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Francisco, California, U.S. | Dec 11 |
 | Netic | [Forward Deployed Engineer (New Grad)](https://startup.jobs/forward-deployed-engineer-new-grad-netic-11023237?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | San Francisco, California, U.S. | Dec 11 |
 | Gauntlet Networks | [Quant Developer (Early Career)](https://startup.jobs/quant-developer-early-career-gauntlet-networks-11013501?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Remote (Los Angeles, California, U.S.) | Dec 10 |
-| Sphere Entertainment Group | [Technology Operations - Summer 2027 Graduate Student Associate](https://startup.jobs/technology-operations-summer-2027-graduate-student-associate-sphere-entertainment-group-llc-11016340?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | California, U.S. | Dec 10 |
 | Formlabs | [Technical Sales Representative (December 2026 Grad)](https://startup.jobs/technical-sales-representative-december-2026-grad-formlabs-11010454?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Massachusetts, U.S. | Dec 9 |
 | SpaceX | [New Graduate Engineer, Chemical \& Materials - '26/'27 (Starlink/Starmind)](https://startup.jobs/new-graduate-engineer-chemical-materials-26-27-starlink-starmind-spacex-10985770?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Texas, U.S. | Dec 7 |
 | SpaceX | [New Graduate Engineer, Electrical - '26/'27 (Starlink/Starmind)](https://startup.jobs/new-graduate-engineer-electrical-26-27-starlink-starmind-spacex-10985771?utm_source=github&utm_medium=list&utm_campaign=new-grad-jobs) | Texas, U.S. | Dec 7 |

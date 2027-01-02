@@ -1,6 +1,6 @@
 # Remote junior jobs at startups
 
-Remote startup jobs for juniors, entry-level hires and new graduates. 61 open jobs from the last 30 days, updated January 02, 2027.
+Remote startup jobs for juniors, entry-level hires and new graduates. 60 open jobs from the last 30 days, updated January 02, 2027.
 
 [All lists](README.md) · [More on startup.jobs](https://startup.jobs/remote-jobs?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs)
 
@@ -68,4 +68,3 @@ Remote startup jobs for juniors, entry-level hires and new graduates. 61 open jo
 | Crux OCM | [Junior Hydraulic/Simulation Engineer](https://startup.jobs/junior-hydraulic-simulation-engineer-crux-ocm-11040371?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Canada) | Dec 7 |
 | TripleTen | [Ejecutivo/a de Ventas Junior \| Inicia en enero 2027](https://startup.jobs/ejecutivo-a-de-ventas-junior-inicia-en-enero-2027-tripleten-10974709?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Colombia) | Dec 7 |
 | TripleTen | [Asesor/a de Admisiones Junior \| Inicia tu carrera en EdTech](https://startup.jobs/asesor-a-de-admisiones-junior-inicia-tu-carrera-en-edtech-tripleten-10974706?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Colombia) | Dec 7 |
-| Ruvixx | [LATAM - Jr Solutions Developer (Argentina Listed for Platform Purposes)](https://startup.jobs/latam-jr-solutions-developer-argentina-listed-for-platform-purposes-ruvixx-10949530?utm_source=github&utm_medium=list&utm_campaign=remote-junior-jobs) | Remote (Argentina) | Dec 3 |
